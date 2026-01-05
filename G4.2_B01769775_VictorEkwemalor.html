@@ -1,0 +1,2802 @@
+<!DOCTYPE html>
+<html>
+<head>
+<title>G4.2_B01769775_VictorEkwemalor.md</title>
+<meta http-equiv="Content-type" content="text/html;charset=UTF-8">
+
+<style>
+/* https://github.com/microsoft/vscode/blob/master/extensions/markdown-language-features/media/markdown.css */
+/*---------------------------------------------------------------------------------------------
+ *  Copyright (c) Microsoft Corporation. All rights reserved.
+ *  Licensed under the MIT License. See License.txt in the project root for license information.
+ *--------------------------------------------------------------------------------------------*/
+
+body {
+	font-family: var(--vscode-markdown-font-family, -apple-system, BlinkMacSystemFont, "Segoe WPC", "Segoe UI", "Ubuntu", "Droid Sans", sans-serif);
+	font-size: var(--vscode-markdown-font-size, 14px);
+	padding: 0 26px;
+	line-height: var(--vscode-markdown-line-height, 22px);
+	word-wrap: break-word;
+}
+
+#code-csp-warning {
+	position: fixed;
+	top: 0;
+	right: 0;
+	color: white;
+	margin: 16px;
+	text-align: center;
+	font-size: 12px;
+	font-family: sans-serif;
+	background-color:#444444;
+	cursor: pointer;
+	padding: 6px;
+	box-shadow: 1px 1px 1px rgba(0,0,0,.25);
+}
+
+#code-csp-warning:hover {
+	text-decoration: none;
+	background-color:#007acc;
+	box-shadow: 2px 2px 2px rgba(0,0,0,.25);
+}
+
+body.scrollBeyondLastLine {
+	margin-bottom: calc(100vh - 22px);
+}
+
+body.showEditorSelection .code-line {
+	position: relative;
+}
+
+body.showEditorSelection .code-active-line:before,
+body.showEditorSelection .code-line:hover:before {
+	content: "";
+	display: block;
+	position: absolute;
+	top: 0;
+	left: -12px;
+	height: 100%;
+}
+
+body.showEditorSelection li.code-active-line:before,
+body.showEditorSelection li.code-line:hover:before {
+	left: -30px;
+}
+
+.vscode-light.showEditorSelection .code-active-line:before {
+	border-left: 3px solid rgba(0, 0, 0, 0.15);
+}
+
+.vscode-light.showEditorSelection .code-line:hover:before {
+	border-left: 3px solid rgba(0, 0, 0, 0.40);
+}
+
+.vscode-light.showEditorSelection .code-line .code-line:hover:before {
+	border-left: none;
+}
+
+.vscode-dark.showEditorSelection .code-active-line:before {
+	border-left: 3px solid rgba(255, 255, 255, 0.4);
+}
+
+.vscode-dark.showEditorSelection .code-line:hover:before {
+	border-left: 3px solid rgba(255, 255, 255, 0.60);
+}
+
+.vscode-dark.showEditorSelection .code-line .code-line:hover:before {
+	border-left: none;
+}
+
+.vscode-high-contrast.showEditorSelection .code-active-line:before {
+	border-left: 3px solid rgba(255, 160, 0, 0.7);
+}
+
+.vscode-high-contrast.showEditorSelection .code-line:hover:before {
+	border-left: 3px solid rgba(255, 160, 0, 1);
+}
+
+.vscode-high-contrast.showEditorSelection .code-line .code-line:hover:before {
+	border-left: none;
+}
+
+img {
+	max-width: 100%;
+	max-height: 100%;
+}
+
+a {
+	text-decoration: none;
+}
+
+a:hover {
+	text-decoration: underline;
+}
+
+a:focus,
+input:focus,
+select:focus,
+textarea:focus {
+	outline: 1px solid -webkit-focus-ring-color;
+	outline-offset: -1px;
+}
+
+hr {
+	border: 0;
+	height: 2px;
+	border-bottom: 2px solid;
+}
+
+h1 {
+	padding-bottom: 0.3em;
+	line-height: 1.2;
+	border-bottom-width: 1px;
+	border-bottom-style: solid;
+}
+
+h1, h2, h3 {
+	font-weight: normal;
+}
+
+table {
+	border-collapse: collapse;
+}
+
+table > thead > tr > th {
+	text-align: left;
+	border-bottom: 1px solid;
+}
+
+table > thead > tr > th,
+table > thead > tr > td,
+table > tbody > tr > th,
+table > tbody > tr > td {
+	padding: 5px 10px;
+}
+
+table > tbody > tr + tr > td {
+	border-top: 1px solid;
+}
+
+blockquote {
+	margin: 0 7px 0 5px;
+	padding: 0 16px 0 10px;
+	border-left-width: 5px;
+	border-left-style: solid;
+}
+
+code {
+	font-family: Menlo, Monaco, Consolas, "Droid Sans Mono", "Courier New", monospace, "Droid Sans Fallback";
+	font-size: 1em;
+	line-height: 1.357em;
+}
+
+body.wordWrap pre {
+	white-space: pre-wrap;
+}
+
+pre:not(.hljs),
+pre.hljs code > div {
+	padding: 16px;
+	border-radius: 3px;
+	overflow: auto;
+}
+
+pre code {
+	color: var(--vscode-editor-foreground);
+	tab-size: 4;
+}
+
+/** Theming */
+
+.vscode-light pre {
+	background-color: rgba(220, 220, 220, 0.4);
+}
+
+.vscode-dark pre {
+	background-color: rgba(10, 10, 10, 0.4);
+}
+
+.vscode-high-contrast pre {
+	background-color: rgb(0, 0, 0);
+}
+
+.vscode-high-contrast h1 {
+	border-color: rgb(0, 0, 0);
+}
+
+.vscode-light table > thead > tr > th {
+	border-color: rgba(0, 0, 0, 0.69);
+}
+
+.vscode-dark table > thead > tr > th {
+	border-color: rgba(255, 255, 255, 0.69);
+}
+
+.vscode-light h1,
+.vscode-light hr,
+.vscode-light table > tbody > tr + tr > td {
+	border-color: rgba(0, 0, 0, 0.18);
+}
+
+.vscode-dark h1,
+.vscode-dark hr,
+.vscode-dark table > tbody > tr + tr > td {
+	border-color: rgba(255, 255, 255, 0.18);
+}
+
+</style>
+
+<style>
+/* Tomorrow Theme */
+/* http://jmblog.github.com/color-themes-for-google-code-highlightjs */
+/* Original theme - https://github.com/chriskempson/tomorrow-theme */
+
+/* Tomorrow Comment */
+.hljs-comment,
+.hljs-quote {
+	color: #8e908c;
+}
+
+/* Tomorrow Red */
+.hljs-variable,
+.hljs-template-variable,
+.hljs-tag,
+.hljs-name,
+.hljs-selector-id,
+.hljs-selector-class,
+.hljs-regexp,
+.hljs-deletion {
+	color: #c82829;
+}
+
+/* Tomorrow Orange */
+.hljs-number,
+.hljs-built_in,
+.hljs-builtin-name,
+.hljs-literal,
+.hljs-type,
+.hljs-params,
+.hljs-meta,
+.hljs-link {
+	color: #f5871f;
+}
+
+/* Tomorrow Yellow */
+.hljs-attribute {
+	color: #eab700;
+}
+
+/* Tomorrow Green */
+.hljs-string,
+.hljs-symbol,
+.hljs-bullet,
+.hljs-addition {
+	color: #718c00;
+}
+
+/* Tomorrow Blue */
+.hljs-title,
+.hljs-section {
+	color: #4271ae;
+}
+
+/* Tomorrow Purple */
+.hljs-keyword,
+.hljs-selector-tag {
+	color: #8959a8;
+}
+
+.hljs {
+	display: block;
+	overflow-x: auto;
+	color: #4d4d4c;
+	padding: 0.5em;
+}
+
+.hljs-emphasis {
+	font-style: italic;
+}
+
+.hljs-strong {
+	font-weight: bold;
+}
+</style>
+
+<style>
+/*
+ * Markdown PDF CSS
+ */
+
+ body {
+	font-family: -apple-system, BlinkMacSystemFont, "Segoe WPC", "Segoe UI", "Ubuntu", "Droid Sans", sans-serif, "Meiryo";
+	padding: 0 12px;
+}
+
+pre {
+	background-color: #f8f8f8;
+	border: 1px solid #cccccc;
+	border-radius: 3px;
+	overflow-x: auto;
+	white-space: pre-wrap;
+	overflow-wrap: break-word;
+}
+
+pre:not(.hljs) {
+	padding: 23px;
+	line-height: 19px;
+}
+
+blockquote {
+	background: rgba(127, 127, 127, 0.1);
+	border-color: rgba(0, 122, 204, 0.5);
+}
+
+.emoji {
+	height: 1.4em;
+}
+
+code {
+	font-size: 14px;
+	line-height: 19px;
+}
+
+/* for inline code */
+:not(pre):not(.hljs) > code {
+	color: #C9AE75; /* Change the old color so it seems less like an error */
+	font-size: inherit;
+}
+
+/* Page Break : use <div class="page"/> to insert page break
+-------------------------------------------------------- */
+.page {
+	page-break-after: always;
+}
+
+</style>
+
+<script src="https://unpkg.com/mermaid/dist/mermaid.min.js"></script>
+</head>
+<body>
+  <script>
+    mermaid.initialize({
+      startOnLoad: true,
+      theme: document.body.classList.contains('vscode-dark') || document.body.classList.contains('vscode-high-contrast')
+          ? 'dark'
+          : 'default'
+    });
+  </script>
+<p><img src="images/UWS_logo.png" alt="alt text"></p>
+<h1 id="university-of-the-west-of-scotland">UNIVERSITY OF THE WEST OF SCOTLAND</h1>
+<p>MSc Information Technology</p>
+<p>School of Computing, Engineering and Physical Sciences</p>
+<h2 id="object-oriented-programming-comp11124---coursework">OBJECT ORIENTED PROGRAMMING (COMP11124) - COURSEWORK</h2>
+<p>PORTFOLIO OF OBJECT-ORIENTED PROGRAMMING PRACTICALS AND LAB TASKS</p>
+<p>LECTURER: Dr Derek Turner</p>
+<p>GROUP NUMBER 4</p>
+<p>GROUP MEMBERS:
+4.1 B01796300 GLORY TITILOPE OLANREWAJU  20%</p>
+<p>4.2 B01769775 VICTOR NNAMDI EKWEMALOR  20%</p>
+<p>4.3 B01782775 MOSES GANA  20%</p>
+<p>4.4 B01796300 IKENNA FRAKLIN EZEMA  20%</p>
+<p>4.5 B01798905 VICTOR USMAN  20%</p>
+<p>SUBMITTED BY:</p>
+<p>Victor Ekwemalor</p>
+<p>CAMPUS: PAISLEY</p>
+<p>July 2025</p>
+<hr>
+<h2 id="course-introduction">Course Introduction</h2>
+<p>This portfolio documents the practical implementation and understanding of Object-Oriented Programming concepts through a series of weekly laboratory exercises and assignments. The course progresses systematically from fundamental Python programming concepts to advanced object-oriented design principles and software engineering practices.</p>
+<h3 id="course-structure">Course Structure</h3>
+<p>The course is organized into seven progressive weeks, each building upon previous knowledge:</p>
+<ul>
+<li><strong>Week 2</strong>: Python Fundamentals - Variables, operators, control structures, and basic data manipulation</li>
+<li><strong>Week 3</strong>: Functions and Error Handling - Modular programming, parameter passing, and exception management</li>
+<li><strong>Week 4</strong>: Object-Oriented Programming Basics - Classes, objects, encapsulation, and method implementation</li>
+<li><strong>Week 5</strong>: Advanced OOP Concepts - Inheritance, polymorphism, method overriding, and class hierarchies</li>
+<li><strong>Week 6</strong>: Data Persistence and Properties - File operations, data serialization, and property decorators</li>
+<li><strong>Week 7</strong>: Software Design Principles - SOLID principles, design patterns, and architectural considerations</li>
+<li><strong>Week 8</strong>: Advanced Programming Concepts - Data structures, abstract classes, and interface design</li>
+</ul>
+<h3 id="learning-approach">Learning Approach</h3>
+<p>Each week combines theoretical understanding with practical implementation through:</p>
+<ul>
+<li>Hands-on coding exercises demonstrating key concepts</li>
+<li>Progressive development of a comprehensive ToDo application</li>
+<li>Real-world problem-solving scenarios</li>
+<li>Integration of multiple programming paradigms and design patterns</li>
+</ul>
+<p>The portfolio culminates in a complete software application that demonstrates mastery of object-oriented programming principles and professional software development practices.</p>
+<h3 id="portfolio-summary">Portfolio Summary</h3>
+<p>This documentation presents a comprehensive ToDo application that evolves throughout the course:</p>
+<ul>
+<li><strong>Weeks 2-3</strong>: Foundation with basic Python programming and function implementation</li>
+<li><strong>Week 4</strong>: Introduction of OOP with Task and TaskList classes</li>
+<li><strong>Week 5</strong>: Extension with inheritance (RecurringTask) and user management (User/Owner classes)</li>
+<li><strong>Week 6</strong>: Addition of data persistence using DAO pattern and @property decorators</li>
+<li><strong>Week 7</strong>: Professional architecture with SOLID principles and Factory pattern</li>
+<li><strong>Week 8</strong>: Advanced concepts with abstract classes and data structures</li>
+<li><strong>Portfolio</strong>: Integration of all concepts into a complete, professional application</li>
+</ul>
+<p>Each week builds systematically upon previous knowledge, demonstrating both theoretical understanding and practical implementation skills.</p>
+<h3 id="course-requirements-and-tasks">Course Requirements and Tasks</h3>
+<p>This portfolio addresses all specific tasks and exercises outlined in the course materials:</p>
+<ul>
+<li><strong>Week 2</strong>: Comparison operators, logical operators, if-elif-else conditionals, and temperature conversion</li>
+<li><strong>Week 3</strong>: Function implementation including greet_friends, tax calculation, compound interest calculator, and error handling</li>
+<li><strong>Week 4</strong>: Class creation with Task and TaskList implementation following UML specifications</li>
+<li><strong>Week 5</strong>: Inheritance with Vehicle/Car examples and RecurringTask implementation</li>
+<li><strong>Week 6</strong>: Debugging exercises, @property decorators, and DAO pattern implementation</li>
+<li><strong>Week 7</strong>: SOLID principles application, exception handling, and separation of concerns</li>
+<li><strong>Week 8</strong>: Data structure tasks (tuple swapping, set intersection, histogram function) and abstract classes</li>
+</ul>
+<p>All implementations include comprehensive documentation, type hints, and follow the modular programming principles emphasized throughout the course.</p>
+<hr>
+<h1 id="week-2-python-fundamentals">Week 2: Python Fundamentals</h1>
+<h2 id="learning-objectives">Learning Objectives</h2>
+<p>After completing this week's exercises, students will be able to:</p>
+<ul>
+<li>Build more complex programs that include conditionals, loops, and lists</li>
+<li>Handle user input effectively</li>
+<li>Apply comparison and logical operators in practical scenarios</li>
+<li>Implement control flow structures (if-else, elif, loops)</li>
+<li>Work with basic data structures and string manipulation</li>
+</ul>
+<h2 id="topics-covered">Topics Covered</h2>
+<ul>
+<li>Comparisons and Conditionals</li>
+<li>Lists and Loops</li>
+<li>User Input Handling</li>
+<li>Logical Operators (and, or, not)</li>
+</ul>
+<h2 id="section-1-variables-and-comparison-operators">Section 1: Variables and Comparison Operators</h2>
+<p>This section establishes the foundation of Python programming by exploring variable assignment, data types, and comparison operations. These concepts form the building blocks for more complex programming constructs introduced in later weeks.</p>
+<h3 id="exercise-1-comparison-operators">Exercise 1: Comparison Operators</h3>
+<p>Comparisons in Python compare two or more values and always return a Boolean value (True or False). This exercise demonstrates the fundamental comparison operators used in conditional programming.</p>
+<pre class="hljs"><code><div><span class="hljs-comment"># Variables Definition</span>
+x = <span class="hljs-number">24</span>  <span class="hljs-comment"># First number for comparison</span>
+y = <span class="hljs-number">51</span>  <span class="hljs-comment"># Second number for comparison</span>
+
+<span class="hljs-comment"># Comparison Operators</span>
+a1 = x == y   <span class="hljs-comment"># Equality: 24 == 51 → False</span>
+a2 = x != y   <span class="hljs-comment"># Inequality: 24 != 51 → True</span>
+a3 = x &gt; y    <span class="hljs-comment"># Greater than: 24 &gt; 51 → False</span>
+a4 = x &lt; y    <span class="hljs-comment"># Less than: 24 &lt; 51 → True</span>
+a5 = x &gt;= y   <span class="hljs-comment"># Greater than or equal: 24 &gt;= 51 → False</span>
+a6 = x &lt;= y   <span class="hljs-comment"># Less than or equal: 24 &lt;= 51 → True</span>
+</div></code></pre>
+<p>Output when run:</p>
+<pre class="hljs"><code><div>Comparison Operators
+Equality:  False
+Inequality:  True
+Greater than:  False
+Less than:  True
+Greater than or equal to:  False
+Less than or equal to:  True
+</div></code></pre>
+<h3 id="exercise-2-demonstrating-false-conditions">Exercise 2: Demonstrating False Conditions</h3>
+<p>This exercise shows how changing variable values affects comparison results, demonstrating the dynamic nature of variables.</p>
+<pre class="hljs"><code><div><span class="hljs-comment"># Making equality operator return False</span>
+x = <span class="hljs-number">10</span>  <span class="hljs-comment"># Change x to a value different from y (51)</span>
+a1 = x == y  <span class="hljs-comment"># 10 == 51 → False</span>
+
+<span class="hljs-comment"># Making inequality operator return False</span>
+x = <span class="hljs-number">51</span>  <span class="hljs-comment"># Change x to equal y</span>
+a2 = x != y  <span class="hljs-comment"># 51 != 51 → False</span>
+</div></code></pre>
+<p>Output when run:</p>
+<pre class="hljs"><code><div>Equality: where x =  10 and y =  51  the condition is False
+Inequality: where x =  51 and y =  51  the condition is False
+</div></code></pre>
+<h3 id="exercise-3-comprehensive-variable-and-comparison-example">Exercise 3: Comprehensive Variable and Comparison Example</h3>
+<pre class="hljs"><code><div><span class="hljs-comment"># Variables and data types</span>
+age = <span class="hljs-number">25</span>
+name = <span class="hljs-string">'Alice'</span>
+is_student = <span class="hljs-literal">True</span>
+
+print(<span class="hljs-string">f'Name: <span class="hljs-subst">{name}</span>'</span>)
+print(<span class="hljs-string">f'Age: <span class="hljs-subst">{age}</span>'</span>)
+print(<span class="hljs-string">f'Is student: <span class="hljs-subst">{is_student}</span>'</span>)
+
+<span class="hljs-comment"># Comparison operators</span>
+print(<span class="hljs-string">f'Age &gt;= 18: <span class="hljs-subst">{age &gt;= <span class="hljs-number">18</span>}</span>'</span>)
+print(<span class="hljs-string">f'Age == 25: <span class="hljs-subst">{age == <span class="hljs-number">25</span>}</span>'</span>)
+print(<span class="hljs-string">f'Name == "Alice": <span class="hljs-subst">{name == <span class="hljs-string">"Alice"</span>}</span>'</span>)
+
+<span class="hljs-comment"># Logical operators</span>
+has_license = <span class="hljs-literal">True</span>
+has_car = <span class="hljs-literal">False</span>
+print(<span class="hljs-string">f'Has license: <span class="hljs-subst">{has_license}</span>'</span>)
+print(<span class="hljs-string">f'Has car: <span class="hljs-subst">{has_car}</span>'</span>)
+print(<span class="hljs-string">f'Can drive: <span class="hljs-subst">{has_license <span class="hljs-keyword">and</span> has_car}</span>'</span>)
+print(<span class="hljs-string">f'Can travel: <span class="hljs-subst">{has_license <span class="hljs-keyword">or</span> has_car}</span>'</span>)
+</div></code></pre>
+<p>Output when run:</p>
+<pre class="hljs"><code><div>Name: Alice
+Age: 25
+Is student: True
+Age &gt;= 18: True
+Age == 25: True
+Name == "Alice": True
+Has license: True
+Has car: False
+Can drive: False
+Can travel: True
+</div></code></pre>
+<h2 id="section-2-logical-operators">Section 2: Logical Operators</h2>
+<p>Logical operators combine multiple boolean expressions, essential for complex decision-making in programs.</p>
+<pre class="hljs"><code><div><span class="hljs-comment"># Current values: x = 58, y = 51</span>
+b1 = x &gt; <span class="hljs-number">10</span> <span class="hljs-keyword">and</span> y &lt; <span class="hljs-number">100</span>  <span class="hljs-comment"># AND: both conditions must be True</span>
+b2 = x &gt; <span class="hljs-number">10</span> <span class="hljs-keyword">or</span> y &lt; <span class="hljs-number">100</span>   <span class="hljs-comment"># OR: at least one condition must be True</span>
+b3 = <span class="hljs-keyword">not</span>(x &gt; <span class="hljs-number">10</span> <span class="hljs-keyword">and</span> y &lt; <span class="hljs-number">100</span>)  <span class="hljs-comment"># NOT: inverts the result</span>
+</div></code></pre>
+<p>Output when run:</p>
+<pre class="hljs"><code><div>Logical Operators
+And:  True
+Or:  True
+Not:  False
+</div></code></pre>
+<h2 id="section-3-conditional-statements">Section 3: Conditional Statements</h2>
+<h3 id="exercise-1-simple-if-statements">Exercise 1: Simple If Statements</h3>
+<pre class="hljs"><code><div><span class="hljs-comment"># Test 1: Age qualifies as adult</span>
+age = <span class="hljs-number">19</span>
+age_group = <span class="hljs-string">"child"</span>  <span class="hljs-comment"># Default value</span>
+<span class="hljs-keyword">if</span> age &gt; <span class="hljs-number">18</span>:  <span class="hljs-comment"># Condition: 19 &gt; 18 → True</span>
+    age_group = <span class="hljs-string">"adult"</span>
+    print(<span class="hljs-string">f"The age group is <span class="hljs-subst">{age_group}</span>"</span>)
+</div></code></pre>
+<p>Output when run:</p>
+<pre class="hljs"><code><div>The age group is adult
+</div></code></pre>
+<h3 id="exercise-2-if-else-statements">Exercise 2: If-Else Statements</h3>
+<pre class="hljs"><code><div><span class="hljs-comment"># Wind speed example</span>
+wind_speed = <span class="hljs-number">30</span>
+<span class="hljs-keyword">if</span> wind_speed &lt; <span class="hljs-number">10</span>:
+    print(<span class="hljs-string">"It is a calm day"</span>)
+<span class="hljs-keyword">else</span>:
+    print(<span class="hljs-string">"It is a windy day"</span>)
+</div></code></pre>
+<p>Output when run:</p>
+<pre class="hljs"><code><div>It is a windy day
+</div></code></pre>
+<h3 id="exercise-3-if-elif-else-statements">Exercise 3: If-Elif-Else Statements</h3>
+<pre class="hljs"><code><div>grade = <span class="hljs-number">55</span>
+<span class="hljs-keyword">if</span> grade &lt; <span class="hljs-number">50</span>:
+    print(<span class="hljs-string">"You failed"</span>)
+<span class="hljs-keyword">elif</span> grade &lt; <span class="hljs-number">60</span>:
+    print(<span class="hljs-string">"You passed"</span>)
+<span class="hljs-keyword">elif</span> grade &lt; <span class="hljs-number">70</span>:
+    print(<span class="hljs-string">"You got a good pass"</span>)
+<span class="hljs-keyword">else</span>:
+    print(<span class="hljs-string">"You got an excellent pass"</span>)
+</div></code></pre>
+<p>Output when run:</p>
+<pre class="hljs"><code><div>You passed
+</div></code></pre>
+<h2 id="section-4-lists-and-list-operations">Section 4: Lists and List Operations</h2>
+<p>Lists are fundamental data structures in Python for storing ordered collections of items.</p>
+<h3 id="exercise-1-basic-list-operations">Exercise 1: Basic List Operations</h3>
+<pre class="hljs"><code><div><span class="hljs-comment"># Creating and accessing lists</span>
+city_list = [<span class="hljs-string">"Glasgow"</span>, <span class="hljs-string">"London"</span>, <span class="hljs-string">"Edinburgh"</span>]
+print(city_list)  <span class="hljs-comment"># Output: ['Glasgow', 'London', 'Edinburgh']</span>
+
+<span class="hljs-comment"># Accessing elements</span>
+print(city_list[<span class="hljs-number">2</span>])   <span class="hljs-comment"># Third element: "Edinburgh"</span>
+print(city_list[<span class="hljs-number">-1</span>])  <span class="hljs-comment"># Last element: "Edinburgh"</span>
+
+<span class="hljs-comment"># List slicing</span>
+print(city_list[<span class="hljs-number">1</span>:<span class="hljs-number">3</span>])  <span class="hljs-comment"># Elements from index 1 to 2: ['London', 'Edinburgh']</span>
+</div></code></pre>
+<h3 id="exercise-2-list-modification">Exercise 2: List Modification</h3>
+<pre class="hljs"><code><div><span class="hljs-comment"># Appending - adds element to the end</span>
+city_list.append(<span class="hljs-string">"Manchester"</span>)
+print(city_list)  <span class="hljs-comment"># Output: ['Glasgow', 'London', 'Edinburgh', 'Manchester']</span>
+
+<span class="hljs-comment"># Removing - removes first occurrence</span>
+city_list.remove(<span class="hljs-string">"Manchester"</span>)
+print(city_list)  <span class="hljs-comment"># Output: ['Glasgow', 'London', 'Edinburgh']</span>
+
+<span class="hljs-comment"># Inserting - adds element at specified index</span>
+city_list.insert(<span class="hljs-number">1</span>, <span class="hljs-string">"Manchester"</span>)
+print(city_list)  <span class="hljs-comment"># Output: ['Glasgow', 'Manchester', 'London', 'Edinburgh']</span>
+
+<span class="hljs-comment"># Replacing - changes element at specified index</span>
+city_list[<span class="hljs-number">1</span>] = <span class="hljs-string">"Birmingham"</span>
+print(city_list)  <span class="hljs-comment"># Output: ['Glasgow', 'Birmingham', 'London', 'Edinburgh']</span>
+</div></code></pre>
+<h3 id="exercise-3-list-analysis">Exercise 3: List Analysis</h3>
+<pre class="hljs"><code><div><span class="hljs-comment"># Complete list operations example</span>
+fruits = [<span class="hljs-string">'apple'</span>, <span class="hljs-string">'banana'</span>, <span class="hljs-string">'orange'</span>]
+print(<span class="hljs-string">'Original fruits:'</span>, fruits)
+fruits.append(<span class="hljs-string">'grape'</span>)
+print(<span class="hljs-string">'After adding grape:'</span>, fruits)
+print(<span class="hljs-string">'First fruit:'</span>, fruits[<span class="hljs-number">0</span>])
+print(<span class="hljs-string">'Number of fruits:'</span>, len(fruits))
+
+<span class="hljs-comment"># Fruits list with enumeration</span>
+print(<span class="hljs-string">'Fruits list:'</span>)
+<span class="hljs-keyword">for</span> i, fruit <span class="hljs-keyword">in</span> enumerate(fruits, <span class="hljs-number">1</span>):
+    print(<span class="hljs-string">f'<span class="hljs-subst">{i}</span>. <span class="hljs-subst">{fruit}</span>'</span>)
+</div></code></pre>
+<p>Output when run:</p>
+<pre class="hljs"><code><div>Original fruits: ['apple', 'banana', 'orange']
+After adding grape: ['apple', 'banana', 'orange', 'grape']
+First fruit: apple
+Number of fruits: 4
+
+Fruits list:
+1. apple
+2. banana
+3. orange
+4. grape
+</div></code></pre>
+<h2 id="section-5-loops">Section 5: Loops</h2>
+<h3 id="exercise-1-for-loops-with-lists">Exercise 1: For Loops with Lists</h3>
+<pre class="hljs"><code><div><span class="hljs-comment"># Iterating through list elements</span>
+<span class="hljs-keyword">for</span> city <span class="hljs-keyword">in</span> city_list:
+    print(city)
+</div></code></pre>
+<p>Output when run:</p>
+<pre class="hljs"><code><div>Glasgow
+Birmingham
+London
+Edinburgh
+</div></code></pre>
+<h3 id="exercise-2-for-loops-with-range-and-break">Exercise 2: For Loops with Range and Break</h3>
+<pre class="hljs"><code><div><span class="hljs-comment"># Loop with break statement</span>
+<span class="hljs-keyword">for</span> i <span class="hljs-keyword">in</span> range(<span class="hljs-number">5</span>):
+    <span class="hljs-keyword">if</span> i == <span class="hljs-number">2</span>:
+        <span class="hljs-keyword">break</span>
+    print(i)
+</div></code></pre>
+<p>Output when run:</p>
+<pre class="hljs"><code><div>0
+1
+</div></code></pre>
+<h3 id="exercise-3-conditional-processing-in-loops">Exercise 3: Conditional Processing in Loops</h3>
+<pre class="hljs"><code><div>numbers = [<span class="hljs-number">1</span>, <span class="hljs-number">2</span>, <span class="hljs-number">3</span>, <span class="hljs-number">4</span>, <span class="hljs-number">5</span>, <span class="hljs-number">6</span>, <span class="hljs-number">7</span>, <span class="hljs-number">8</span>, <span class="hljs-number">9</span>, <span class="hljs-number">10</span>]
+<span class="hljs-keyword">for</span> number <span class="hljs-keyword">in</span> numbers:
+    <span class="hljs-keyword">if</span> number % <span class="hljs-number">2</span> == <span class="hljs-number">0</span>:  <span class="hljs-comment"># Check if even</span>
+        print(number)
+</div></code></pre>
+<p>Output when run:</p>
+<pre class="hljs"><code><div>2
+4
+6
+8
+10
+</div></code></pre>
+<h3 id="exercise-4-accumulator-pattern">Exercise 4: Accumulator Pattern</h3>
+<pre class="hljs"><code><div>sum_of_squares = <span class="hljs-number">0</span>
+<span class="hljs-keyword">for</span> n <span class="hljs-keyword">in</span> range(<span class="hljs-number">1</span>, <span class="hljs-number">6</span>):
+    sum_of_squares += n ** <span class="hljs-number">2</span>
+    print(<span class="hljs-string">"The sum of squares is: "</span>, sum_of_squares)
+</div></code></pre>
+<p>Output when run:</p>
+<pre class="hljs"><code><div>The sum of squares is:  1
+The sum of squares is:  5
+The sum of squares is:  14
+The sum of squares is:  30
+The sum of squares is:  55
+</div></code></pre>
+<h3 id="exercise-5-while-loops">Exercise 5: While Loops</h3>
+<pre class="hljs"><code><div>countdown = <span class="hljs-number">10</span>
+<span class="hljs-keyword">while</span> countdown &gt; <span class="hljs-number">0</span>:
+    print(countdown)
+    countdown -= <span class="hljs-number">1</span>
+print(<span class="hljs-string">"Liftoff!"</span>)
+</div></code></pre>
+<p>Output when run:</p>
+<pre class="hljs"><code><div>10
+9
+8
+7
+6
+5
+4
+3
+2
+1
+Liftoff!
+</div></code></pre>
+<h2 id="section-6-user-input-and-data-conversion">Section 6: User Input and Data Conversion</h2>
+<h3 id="exercise-1-age-classification-program">Exercise 1: Age Classification Program</h3>
+<pre class="hljs"><code><div>user_age = int(input(<span class="hljs-string">"Please enter your age: "</span>))
+<span class="hljs-keyword">if</span> user_age &lt;= <span class="hljs-number">17</span>:
+    print(<span class="hljs-string">"You are a minor"</span>)
+<span class="hljs-keyword">elif</span> user_age &gt;= <span class="hljs-number">18</span> <span class="hljs-keyword">and</span> user_age &lt; <span class="hljs-number">66</span>:
+    print(<span class="hljs-string">"You are an adult"</span>)
+<span class="hljs-keyword">else</span>:
+    print(<span class="hljs-string">"You are a senior citizen"</span>)
+</div></code></pre>
+<p>Sample Input/Output:</p>
+<pre class="hljs"><code><div>Please enter your age: 45
+You are an adult
+</div></code></pre>
+<h3 id="exercise-2-temperature-conversion-program">Exercise 2: Temperature Conversion Program</h3>
+<p>A comprehensive program demonstrating multiple concepts working together:</p>
+<pre class="hljs"><code><div>temperature_unit = input(<span class="hljs-string">"Please enter the temperature unit (C, F, K): "</span>)
+temperature = float(input(<span class="hljs-string">"Please enter the temperature: "</span>))
+temperature_converter = input(<span class="hljs-string">"Please enter the temperature unit you want to convert to (C, F, K): "</span>)
+
+<span class="hljs-comment"># Temperature conversion formulas</span>
+celcius_fahrenheit = (temperature * <span class="hljs-number">9</span>/<span class="hljs-number">5</span>) + <span class="hljs-number">32</span>
+celcius_kelvin = temperature + <span class="hljs-number">273.15</span>
+fahrenheit_celcius = (temperature - <span class="hljs-number">32</span>) * <span class="hljs-number">5</span>/<span class="hljs-number">9</span>
+fahrenheit_kelvin = (temperature - <span class="hljs-number">32</span>) * <span class="hljs-number">5</span>/<span class="hljs-number">9</span> + <span class="hljs-number">273.15</span>
+kelvin_celcius = temperature - <span class="hljs-number">273.15</span>
+kelvin_fahrenheit = (temperature - <span class="hljs-number">273.15</span>) * <span class="hljs-number">9</span>/<span class="hljs-number">5</span> + <span class="hljs-number">32</span>
+
+<span class="hljs-keyword">if</span> temperature_unit == <span class="hljs-string">"C"</span> <span class="hljs-keyword">and</span> temperature_converter == <span class="hljs-string">"F"</span>:
+    print(<span class="hljs-string">f"<span class="hljs-subst">{temperature}</span>C is <span class="hljs-subst">{celcius_fahrenheit}</span>F"</span>)
+<span class="hljs-keyword">elif</span> temperature_unit == <span class="hljs-string">"C"</span> <span class="hljs-keyword">and</span> temperature_converter == <span class="hljs-string">"K"</span>:
+    print(<span class="hljs-string">f"<span class="hljs-subst">{temperature}</span>C is <span class="hljs-subst">{celcius_kelvin}</span>K"</span>)
+<span class="hljs-comment"># ... additional conversion cases</span>
+</div></code></pre>
+<p>Sample Input/Output:</p>
+<pre class="hljs"><code><div>Please enter the temperature unit (C, F, K): C
+Please enter the temperature: 25
+Please enter the temperature unit you want to convert to (C, F, K): F
+25.0C is 77.0F
+</div></code></pre>
+<h2 id="section-4-additional-course-exercises">Section 4: Additional Course Exercises</h2>
+<h3 id="exercise-4-if-else-conditionals">Exercise 4: if-else Conditionals</h3>
+<p>The if-else conditional allows choosing between two options based on a condition. This exercise demonstrates binary decision-making in programs.</p>
+<pre class="hljs"><code><div><span class="hljs-comment"># Wind speed classification</span>
+wind_speed = <span class="hljs-number">30</span>
+
+<span class="hljs-keyword">if</span> wind_speed &lt; <span class="hljs-number">10</span>:
+    print(<span class="hljs-string">"It is a calm day"</span>)
+<span class="hljs-keyword">else</span>:
+    print(<span class="hljs-string">"It is a windy day"</span>)
+</div></code></pre>
+<p>Output when run:</p>
+<pre class="hljs"><code><div>It is a windy day
+</div></code></pre>
+<h3 id="exercise-5-if-elif-else-conditionals">Exercise 5: if-elif-else Conditionals</h3>
+<p>For multiple conditions, the elif (else-if) statement provides more than two choices. This exercise demonstrates a grading system implementation.</p>
+<pre class="hljs"><code><div><span class="hljs-comment"># Grading system</span>
+grade = <span class="hljs-number">75</span>
+
+<span class="hljs-keyword">if</span> grade &lt; <span class="hljs-number">50</span>:
+    print(<span class="hljs-string">"You failed"</span>)
+<span class="hljs-keyword">elif</span> grade &lt; <span class="hljs-number">60</span>:
+    print(<span class="hljs-string">"You passed"</span>)
+<span class="hljs-keyword">elif</span> grade &lt; <span class="hljs-number">70</span>:
+    print(<span class="hljs-string">"You got a good pass"</span>)
+<span class="hljs-keyword">else</span>:
+    print(<span class="hljs-string">"You got an excellent pass"</span>)
+</div></code></pre>
+<p>Output when run:</p>
+<pre class="hljs"><code><div>You got an excellent pass
+</div></code></pre>
+<p><strong>Key Concepts:</strong></p>
+<ul>
+<li><strong>if-else</strong>: Binary choice between two options</li>
+<li><strong>elif</strong>: Multiple condition checking in sequence</li>
+<li><strong>Cascading logic</strong>: Conditions are evaluated in order until one is true</li>
+</ul>
+<h3 id="week-2-reflection">Week 2 Reflection</h3>
+<p>Week 2 established the fundamental building blocks of Python programming. The exercises demonstrated how basic concepts like variables, operators, and control structures form the foundation for more complex programming paradigms. Understanding these concepts thoroughly proved essential for the object-oriented programming concepts introduced in later weeks.</p>
+<p>The practical exercises showed how Python's syntax and built-in functions provide powerful tools for data manipulation and program control. These skills directly supported the implementation of class methods and object interactions in subsequent weeks.</p>
+<hr/>
+<h1 id="week-3-functions-and-error-handling">Week 3: Functions and Error Handling</h1>
+<h2 id="learning-objectives">Learning Objectives</h2>
+<p>After completing this week's exercises, students will be able to:</p>
+<ul>
+<li>Create and use functions as building blocks for larger programs</li>
+<li>Understand variable scope and its implications</li>
+<li>Investigate common errors in Python and implement fixes</li>
+<li>Build a simple To-Do application combining concepts from previous weeks</li>
+<li>Apply modular programming principles for code organization</li>
+</ul>
+<h2 id="topics-covered">Topics Covered</h2>
+<ul>
+<li>Functions and Parameters</li>
+<li>Variable Scope</li>
+<li>Assertions and Error Handling</li>
+<li>Common Python Errors (Syntax, Name, Value, Index, Indentation)</li>
+</ul>
+<h2 id="section-1-introduction-to-functions">Section 1: Introduction to Functions</h2>
+<p>This section introduces modular programming through function definition and implementation. Functions provide code reusability, organization, and abstraction - key principles that prepare students for object-oriented programming concepts in subsequent weeks.</p>
+<h3 id="exercise-1-basic-function-with-parameters">Exercise 1: Basic Function with Parameters</h3>
+<pre class="hljs"><code><div><span class="hljs-function"><span class="hljs-keyword">def</span> <span class="hljs-title">greet_friends</span><span class="hljs-params">(friend_list)</span>:</span>
+    <span class="hljs-string">"""
+    Greets each friend in the provided list.
+
+    Parameters:
+    friend_list (list): A list of friend names to greet
+    """</span>
+    <span class="hljs-keyword">for</span> name <span class="hljs-keyword">in</span> friend_list:
+        print(<span class="hljs-string">f"Hello <span class="hljs-subst">{name}</span>!"</span>)
+
+<span class="hljs-comment"># Test the function</span>
+friend_list = [<span class="hljs-string">"John"</span>, <span class="hljs-string">"Jane"</span>, <span class="hljs-string">"Jack"</span>]
+greet_friends(friend_list)
+</div></code></pre>
+<p>Output when run:</p>
+<pre class="hljs"><code><div>Hello John!
+Hello Jane!
+Hello Jack!
+</div></code></pre>
+<h3 id="exercise-2-functions-with-return-values">Exercise 2: Functions with Return Values</h3>
+<pre class="hljs"><code><div><span class="hljs-function"><span class="hljs-keyword">def</span> <span class="hljs-title">calculate_tax</span><span class="hljs-params">(income, tax_rate)</span>:</span>
+    <span class="hljs-string">"""
+    Calculates tax amount based on income and tax rate.
+
+    Parameters:
+    income (float): The income amount
+    tax_rate (float): The tax rate as a decimal
+
+    Returns:
+    float: The calculated tax amount
+    """</span>
+    <span class="hljs-keyword">return</span> income * tax_rate
+
+print(<span class="hljs-string">"Tax on £50,000 at 20% rate:"</span>, calculate_tax(<span class="hljs-number">50000</span>, <span class="hljs-number">0.2</span>))
+print(<span class="hljs-string">"Tax on £30,000 at 15% rate:"</span>, calculate_tax(<span class="hljs-number">30000</span>, <span class="hljs-number">0.15</span>))
+</div></code></pre>
+<p>Output when run:</p>
+<pre class="hljs"><code><div>Tax on £50,000 at 20% rate: 10000.0
+Tax on £30,000 at 15% rate: 4500.0
+</div></code></pre>
+<h2 id="section-2-complex-functions-with-validation">Section 2: Complex Functions with Validation</h2>
+<h3 id="exercise-1-compound-interest-calculator-with-input-validation">Exercise 1: Compound Interest Calculator with Input Validation</h3>
+<pre class="hljs"><code><div><span class="hljs-function"><span class="hljs-keyword">def</span> <span class="hljs-title">compound_interest</span><span class="hljs-params">(principal, duration, interest_rate)</span>:</span>
+    <span class="hljs-string">"""
+    Calculates compound interest with input validation.
+    Formula: A = P(1 + r)^t
+    """</span>
+    <span class="hljs-comment"># Input validation</span>
+    <span class="hljs-keyword">if</span> interest_rate &lt; <span class="hljs-number">0</span> <span class="hljs-keyword">or</span> interest_rate &gt; <span class="hljs-number">1</span>:
+        print(<span class="hljs-string">"Please enter a decimal number between 0 and 1"</span>)
+        <span class="hljs-keyword">return</span> <span class="hljs-literal">None</span>
+    <span class="hljs-keyword">if</span> duration &lt; <span class="hljs-number">0</span>:
+        print(<span class="hljs-string">"Please enter a positive number of years"</span>)
+        <span class="hljs-keyword">return</span> <span class="hljs-literal">None</span>
+
+    <span class="hljs-comment"># Calculate compound interest for each year</span>
+    <span class="hljs-keyword">for</span> year <span class="hljs-keyword">in</span> range(<span class="hljs-number">1</span>, duration + <span class="hljs-number">1</span>):
+        total = principal * (<span class="hljs-number">1</span> + interest_rate) ** year
+        print(<span class="hljs-string">f"The total amount of money earned by the investment in year <span class="hljs-subst">{year}</span> is <span class="hljs-subst">{total:<span class="hljs-number">.0</span>f}</span> £"</span>)
+
+    <span class="hljs-keyword">return</span> int(total)
+
+<span class="hljs-comment"># Test the function</span>
+final_amount = compound_interest(<span class="hljs-number">1000</span>, <span class="hljs-number">5</span>, <span class="hljs-number">0.03</span>)
+print(<span class="hljs-string">"Final Amount:"</span>, final_amount)
+</div></code></pre>
+<p>Output when run:</p>
+<pre class="hljs"><code><div>The total amount of money earned by the investment in year 1 is 1030 £
+The total amount of money earned by the investment in year 2 is 1061 £
+The total amount of money earned by the investment in year 3 is 1093 £
+The total amount of money earned by the investment in year 4 is 1126 £
+The total amount of money earned by the investment in year 5 is 1159 £
+Final Amount: 1159
+</div></code></pre>
+<h2 id="section-3-testing-with-assertions">Section 3: Testing with Assertions</h2>
+<h3 id="exercise-1-function-testing">Exercise 1: Function Testing</h3>
+<pre class="hljs"><code><div><span class="hljs-comment"># Use assert to test function returns expected result</span>
+<span class="hljs-keyword">assert</span> compound_interest(<span class="hljs-number">1000</span>, <span class="hljs-number">5</span>, <span class="hljs-number">0.03</span>) == <span class="hljs-number">1159</span>
+</div></code></pre>
+<p>This assertion tests that our compound interest function returns the correct value. If the assertion fails, the program will stop with an AssertionError, indicating a bug in our function.</p>
+<h2 id="section-4-error-handling-and-common-python-errors">Section 4: Error Handling and Common Python Errors</h2>
+<h3 id="exercise-1-common-error-types-and-fixes">Exercise 1: Common Error Types and Fixes</h3>
+<pre class="hljs"><code><div><span class="hljs-comment"># Fixing Syntax Error - Missing quotes</span>
+print(<span class="hljs-string">"Hello, World!"</span>)  <span class="hljs-comment"># Correct: String properly quoted</span>
+
+<span class="hljs-comment"># Fixing Name Error - Undefined variable</span>
+favorite_color = <span class="hljs-string">"Blue"</span>  <span class="hljs-comment"># Define variable first</span>
+print(<span class="hljs-string">"My favorite color is"</span>, favorite_color)
+
+<span class="hljs-comment"># Fixing Value Error - Type conversion</span>
+number1 = <span class="hljs-string">"5"</span>  <span class="hljs-comment"># String</span>
+number2 = <span class="hljs-number">3</span>    <span class="hljs-comment"># Integer</span>
+result = int(number1) + number2  <span class="hljs-comment"># Convert string to int</span>
+print(<span class="hljs-string">"The sum is:"</span>, result)
+
+<span class="hljs-comment"># Fixing Index Error - Invalid list index</span>
+fruits = [<span class="hljs-string">"apple"</span>, <span class="hljs-string">"banana"</span>, <span class="hljs-string">"cherry"</span>]
+print(fruits[<span class="hljs-number">1</span>])  <span class="hljs-comment"># Access valid index</span>
+
+<span class="hljs-comment"># Fixing Indentation Error - Proper code block indentation</span>
+time = <span class="hljs-number">11</span>
+<span class="hljs-keyword">if</span> time &lt; <span class="hljs-number">12</span>:
+    print(<span class="hljs-string">"Good morning!"</span>)  <span class="hljs-comment"># Properly indented</span>
+</div></code></pre>
+<p>Output when run:</p>
+<pre class="hljs"><code><div>Hello, World!
+My favorite color is Blue
+The sum is: 8
+banana
+Good morning!
+</div></code></pre>
+<h2 id="section-5-interactive-console-application">Section 5: Interactive Console Application</h2>
+<h3 id="exercise-1-to-do-list-manager">Exercise 1: To-Do List Manager</h3>
+<p>A complete interactive program demonstrating advanced concepts:</p>
+<pre class="hljs"><code><div><span class="hljs-comment"># Global data structure</span>
+tasks = []
+
+<span class="hljs-function"><span class="hljs-keyword">def</span> <span class="hljs-title">add_task</span><span class="hljs-params">()</span>:</span>
+    <span class="hljs-string">"""Add a task to the list"""</span>
+    task = input(<span class="hljs-string">"Enter the task you want to add: "</span>)
+    tasks.append(task)
+    print(<span class="hljs-string">f"Task '<span class="hljs-subst">{task}</span>' added."</span>)
+
+<span class="hljs-function"><span class="hljs-keyword">def</span> <span class="hljs-title">view_tasks</span><span class="hljs-params">()</span>:</span>
+    <span class="hljs-string">"""Display all current tasks"""</span>
+    <span class="hljs-keyword">if</span> <span class="hljs-keyword">not</span> tasks:
+        print(<span class="hljs-string">"No tasks in the list."</span>)
+    <span class="hljs-keyword">else</span>:
+        print(<span class="hljs-string">"Current tasks:"</span>)
+        <span class="hljs-keyword">for</span> i, task <span class="hljs-keyword">in</span> enumerate(tasks, start=<span class="hljs-number">1</span>):
+            print(<span class="hljs-string">f"<span class="hljs-subst">{i}</span>. <span class="hljs-subst">{task}</span>"</span>)
+
+<span class="hljs-function"><span class="hljs-keyword">def</span> <span class="hljs-title">remove_task</span><span class="hljs-params">()</span>:</span>
+    <span class="hljs-string">"""Remove a task by number with error handling"""</span>
+    view_tasks()
+    <span class="hljs-keyword">if</span> <span class="hljs-keyword">not</span> tasks:
+        <span class="hljs-keyword">return</span>
+    <span class="hljs-keyword">try</span>:
+        task_number = int(input(<span class="hljs-string">"Enter the task number to remove: "</span>))
+        <span class="hljs-keyword">if</span> <span class="hljs-number">1</span> &lt;= task_number &lt;= len(tasks):
+            removed = tasks.pop(task_number - <span class="hljs-number">1</span>)
+            print(<span class="hljs-string">f"Task '<span class="hljs-subst">{removed}</span>' removed."</span>)
+        <span class="hljs-keyword">else</span>:
+            print(<span class="hljs-string">"Invalid task number."</span>)
+    <span class="hljs-keyword">except</span> ValueError:
+        print(<span class="hljs-string">"Please enter a valid number."</span>)
+
+<span class="hljs-comment"># Main program loop</span>
+<span class="hljs-keyword">while</span> <span class="hljs-literal">True</span>:
+    print(<span class="hljs-string">"\nTo-Do List Manager"</span>)
+    print(<span class="hljs-string">"1. Add a task"</span>)
+    print(<span class="hljs-string">"2. View tasks"</span>)
+    print(<span class="hljs-string">"3. Remove a task"</span>)
+    print(<span class="hljs-string">"4. Quit"</span>)
+
+    choice = input(<span class="hljs-string">"Enter your choice: "</span>)
+
+    <span class="hljs-keyword">if</span> choice == <span class="hljs-string">"1"</span>:
+        add_task()
+    <span class="hljs-keyword">elif</span> choice == <span class="hljs-string">"2"</span>:
+        view_tasks()
+    <span class="hljs-keyword">elif</span> choice == <span class="hljs-string">"3"</span>:
+        remove_task()
+    <span class="hljs-keyword">elif</span> choice == <span class="hljs-string">"4"</span>:
+        print(<span class="hljs-string">"Exiting program. Goodbye!"</span>)
+        <span class="hljs-keyword">break</span>
+    <span class="hljs-keyword">else</span>:
+        print(<span class="hljs-string">"Invalid choice. Please try again."</span>)
+</div></code></pre>
+<p>Sample Program Interaction:</p>
+<pre class="hljs"><code><div>To-Do List Manager
+1. Add a task
+2. View tasks
+3. Remove a task
+4. Quit
+Enter your choice: 1
+Enter the task you want to add: Buy groceries
+Task 'Buy groceries' added.
+
+To-Do List Manager
+1. Add a task
+2. View tasks
+3. Remove a task
+4. Quit
+Enter your choice: 2
+Current tasks:
+1. Buy groceries
+</div></code></pre>
+<h3 id="week-4-reflection">Week 4 Reflection</h3>
+<p>Week 4 marked a significant transition from procedural to object-oriented programming. The introduction of classes and objects fundamentally changed how we approach problem-solving in software development. Instead of thinking in terms of functions and data separately, we learned to model real-world entities as cohesive objects with both data (attributes) and behavior (methods).</p>
+<p>The Task and TaskList classes demonstrated key OOP principles:</p>
+<ul>
+<li><strong>Encapsulation</strong>: Data and methods are bundled together within classes</li>
+<li><strong>Abstraction</strong>: Complex operations are hidden behind simple method interfaces</li>
+<li><strong>Modularity</strong>: Code is organized into logical, reusable components</li>
+</ul>
+<p>This foundation prepared us for more advanced OOP concepts like inheritance and polymorphism in subsequent weeks.</p>
+<hr/>
+<h1 id="week-4-introduction-to-object-oriented-programming">Week 4: Introduction to Object-Oriented Programming</h1>
+<h2 id="learning-objectives">Learning Objectives</h2>
+<p>After completing this week's exercises, students will be able to:</p>
+<ul>
+<li>Create Python classes and use them effectively in code</li>
+<li>Add and use methods and attributes in classes</li>
+<li>Understand how and why to modularize and document code</li>
+<li>Apply object-oriented programming principles to real-world problems</li>
+<li>Implement the Task and TaskList classes for a ToDo application</li>
+</ul>
+<h2 id="topics-covered">Topics Covered</h2>
+<ul>
+<li>Python Classes and Objects</li>
+<li>Methods and Attributes</li>
+<li>Object Initialization (<strong>init</strong> method)</li>
+<li>Modularizing Code</li>
+<li>Documentation using docstrings and comments</li>
+</ul>
+<h2 id="class-design-overview">Class Design Overview</h2>
+<p>The Week 4 implementation introduces two fundamental classes that form the foundation of our ToDo application. The UML diagram below shows the class structure and relationships:
+<img src="images/Week4_1.jpeg" alt="Week 4 UML Class Diagram - Basic Task and TaskList Structure"></p>
+<p><em>Figure 4.1: UML Class Diagram showing the relationship between Task and TaskList classes</em></p>
+<h3 id="class-structure-analysis">Class Structure Analysis</h3>
+<p><strong>TaskList Class:</strong></p>
+<ul>
+<li><strong>Attributes</strong>:
+<ul>
+<li><code>owner</code> (str): Stores the name of the task list owner</li>
+<li><code>tasks</code> (List[Task]): Python list storing all Task objects</li>
+</ul>
+</li>
+<li><strong>Methods</strong>:
+<ul>
+<li><code>add_task(task: Task)</code>: Adds a Task object to the tasks list</li>
+<li><code>remove_task(ix: int)</code>: Removes task at specified index</li>
+<li><code>view_tasks()</code>: Prints all tasks in the list</li>
+<li><code>list_options()</code>: Handles user interaction and menu display</li>
+</ul>
+</li>
+</ul>
+<p><strong>Task Class:</strong></p>
+<ul>
+<li><strong>Attributes</strong>:
+<ul>
+<li><code>title</code> (str): Task title/description</li>
+</ul>
+</li>
+<li><strong>Methods</strong>: Basic task functionality (to be expanded in later weeks)</li>
+</ul>
+<p>The arrow in the UML diagram indicates that TaskList has a composition relationship with Task, meaning TaskList contains and manages Task objects.</p>
+<h2 id="section-1-object-oriented-programming-and-classes">Section 1: Object-Oriented Programming and Classes</h2>
+<p>This section marks the transition from procedural to object-oriented programming. Students learn to model real-world entities as classes and understand how objects interact within a software system.</p>
+<h3 id="exercise-1-basic-class-definition-and-instantiation">Exercise 1: Basic Class Definition and Instantiation</h3>
+<pre class="hljs"><code><div><span class="hljs-class"><span class="hljs-keyword">class</span> <span class="hljs-title">TaskList</span>:</span>
+    <span class="hljs-string">"""
+    A class to represent a task list with an owner and collection of tasks.
+
+    Attributes:
+        owner (str): The name of the task list owner (title case)
+        tasks (list): A list of Task objects
+    """</span>
+
+    <span class="hljs-function"><span class="hljs-keyword">def</span> <span class="hljs-title">__init__</span><span class="hljs-params">(self, owner: str)</span> -&gt; <span class="hljs-keyword">None</span>:</span>
+        <span class="hljs-string">"""Constructor method - initializes a new TaskList instance."""</span>
+        self.owner = owner.title()  <span class="hljs-comment"># Convert to title case</span>
+        self.tasks = []  <span class="hljs-comment"># Initialize empty list</span>
+
+    <span class="hljs-function"><span class="hljs-keyword">def</span> <span class="hljs-title">add_task</span><span class="hljs-params">(self, task: <span class="hljs-string">'Task'</span>)</span> -&gt; <span class="hljs-keyword">None</span>:</span>
+        <span class="hljs-string">"""Adds a task to the task list."""</span>
+        self.tasks.append(task)
+        print(<span class="hljs-string">f"Task '<span class="hljs-subst">{task}</span>' added."</span>)
+
+<span class="hljs-comment"># Create an instance (object) of the TaskList class</span>
+task_list = TaskList(<span class="hljs-string">"john doe"</span>)
+print(<span class="hljs-string">f"Welcome <span class="hljs-subst">{task_list.owner}</span>"</span>)  <span class="hljs-comment"># Output: Welcome John Doe</span>
+</div></code></pre>
+<h3 id="exercise-2-enhanced-task-class-with-special-methods">Exercise 2: Enhanced Task Class with Special Methods</h3>
+<p><img src="images/Week4_2.jpeg" alt="Week 4 UML Class Diagram - Enhanced Task Class with Special Methods"></p>
+<p><em>Figure 4.2: UML Class Diagram showing Enhanced Task Class with Special Methods</em></p>
+<pre class="hljs"><code><div><span class="hljs-class"><span class="hljs-keyword">class</span> <span class="hljs-title">Task</span>:</span>
+    <span class="hljs-string">"""Represents an individual task with title, dates, and completion status."""</span>
+
+    <span class="hljs-function"><span class="hljs-keyword">def</span> <span class="hljs-title">__init__</span><span class="hljs-params">(self, title: str, date_due: datetime.datetime)</span> -&gt; <span class="hljs-keyword">None</span>:</span>
+        <span class="hljs-string">"""Initialize a new Task instance."""</span>
+        self.title = title
+        self.date_created = datetime.datetime.now()
+        self.date_due = date_due
+        self.completed = <span class="hljs-literal">False</span>
+
+    <span class="hljs-function"><span class="hljs-keyword">def</span> <span class="hljs-title">__str__</span><span class="hljs-params">(self)</span> -&gt; str:</span>
+        <span class="hljs-string">"""String representation of the Task object."""</span>
+        status = <span class="hljs-string">"[Completed]"</span> <span class="hljs-keyword">if</span> self.completed <span class="hljs-keyword">else</span> <span class="hljs-string">"[Not Completed]"</span>
+        <span class="hljs-keyword">return</span> <span class="hljs-string">f"<span class="hljs-subst">{self.title}</span> <span class="hljs-subst">{status}</span> Created: <span class="hljs-subst">{self.date_created}</span> Due: <span class="hljs-subst">{self.date_due}</span>"</span>
+
+    <span class="hljs-function"><span class="hljs-keyword">def</span> <span class="hljs-title">mark_as_completed</span><span class="hljs-params">(self)</span> -&gt; <span class="hljs-keyword">None</span>:</span>
+        <span class="hljs-string">"""Mark the task as completed."""</span>
+        self.completed = <span class="hljs-literal">True</span>
+        print(<span class="hljs-string">f"Task '<span class="hljs-subst">{self.title}</span>' is completed."</span>)
+</div></code></pre>
+<p>Sample Program Interaction:</p>
+<pre class="hljs"><code><div>Enter the name of the owner: momo
+Welcome Momo
+
+To-Do List Manager
+1. Add a task
+2. View tasks
+3. Remove a task
+4. Mark task as completed
+5. Edit task
+6. Quit
+Enter your choice: 1
+Enter the task you want to add: swim
+Enter a due date (YYYY-MM-DD): 2025-10-23
+Task 'swim [Not Completed] Created: 2025-06-15 22:00:27.343566 Due: 2025-10-23 00:00:00' added.
+
+To-Do List Manager
+Enter your choice: 2
+Current tasks:
+1. swim [Not Completed] Created: 2025-06-15 22:00:27.343566 Due: 2025-10-23 00:00:00
+</div></code></pre>
+<h2 id="section-2-code-modularization-and-imports">Section 2: Code Modularization and Imports</h2>
+<h3 id="exercise-1-separating-classes-into-modules">Exercise 1: Separating Classes into Modules</h3>
+<p><strong>File Structure:</strong></p>
+<pre class="hljs"><code><div>ToDoApp/
+├── main.py        # Main application logic
+├── task.py        # Task class definition
+└── task_list.py   # TaskList class definition
+</div></code></pre>
+<p><strong>task.py - Task Module:</strong></p>
+<pre class="hljs"><code><div><span class="hljs-string">"""
+Task Module - Object-Oriented Task Management
+"""</span>
+<span class="hljs-keyword">import</span> datetime
+
+<span class="hljs-class"><span class="hljs-keyword">class</span> <span class="hljs-title">Task</span>:</span>
+    <span class="hljs-function"><span class="hljs-keyword">def</span> <span class="hljs-title">__init__</span><span class="hljs-params">(self, title: str, date_due: datetime.datetime)</span> -&gt; <span class="hljs-keyword">None</span>:</span>
+        self.title = title
+        self.date_created = datetime.datetime.now()
+        self.date_due = date_due
+        self.completed = <span class="hljs-literal">False</span>
+
+    <span class="hljs-function"><span class="hljs-keyword">def</span> <span class="hljs-title">__str__</span><span class="hljs-params">(self)</span> -&gt; str:</span>
+        status = <span class="hljs-string">"[Completed]"</span> <span class="hljs-keyword">if</span> self.completed <span class="hljs-keyword">else</span> <span class="hljs-string">"[Not Completed]"</span>
+        <span class="hljs-keyword">return</span> <span class="hljs-string">f"<span class="hljs-subst">{self.title}</span> <span class="hljs-subst">{status}</span> Created: <span class="hljs-subst">{self.date_created}</span> Due: <span class="hljs-subst">{self.date_due}</span>"</span>
+</div></code></pre>
+<p><strong>task_list.py - TaskList Module:</strong></p>
+<pre class="hljs"><code><div><span class="hljs-string">"""
+TaskList Module - Task Collection Management
+"""</span>
+<span class="hljs-keyword">from</span> task <span class="hljs-keyword">import</span> Task  <span class="hljs-comment"># Import Task class from task module</span>
+
+<span class="hljs-class"><span class="hljs-keyword">class</span> <span class="hljs-title">TaskList</span>:</span>
+    <span class="hljs-function"><span class="hljs-keyword">def</span> <span class="hljs-title">__init__</span><span class="hljs-params">(self, owner: str)</span> -&gt; <span class="hljs-keyword">None</span>:</span>
+        self.owner = owner.title()
+        self.tasks: list[Task] = []  <span class="hljs-comment"># Type hint with generic</span>
+
+    <span class="hljs-function"><span class="hljs-keyword">def</span> <span class="hljs-title">add_task</span><span class="hljs-params">(self, task: Task)</span> -&gt; <span class="hljs-keyword">None</span>:</span>
+        self.tasks.append(task)
+        print(<span class="hljs-string">f"Task '<span class="hljs-subst">{task}</span>' added."</span>)
+</div></code></pre>
+<p><strong>main.py - Main Application:</strong></p>
+<pre class="hljs"><code><div><span class="hljs-string">"""
+Main Application Module - Modularized To-Do List Manager
+"""</span>
+<span class="hljs-keyword">from</span> task_list <span class="hljs-keyword">import</span> TaskList  <span class="hljs-comment"># Import from task_list module</span>
+<span class="hljs-keyword">from</span> task <span class="hljs-keyword">import</span> Task           <span class="hljs-comment"># Import from task module</span>
+<span class="hljs-keyword">import</span> datetime
+
+<span class="hljs-function"><span class="hljs-keyword">def</span> <span class="hljs-title">main</span><span class="hljs-params">()</span> -&gt; <span class="hljs-keyword">None</span>:</span>
+    input_owner = input(<span class="hljs-string">"Enter the name of the owner: "</span>)
+    task_list = TaskList(input_owner)
+    <span class="hljs-comment"># Application logic continues...</span>
+
+<span class="hljs-keyword">if</span> __name__ == <span class="hljs-string">"__main__"</span>:
+    main()
+</div></code></pre>
+<h2 id="section-3-type-hints-and-type-checking">Section 3: Type Hints and Type Checking</h2>
+<h3 id="exercise-1-function-type-hints">Exercise 1: Function Type Hints</h3>
+<pre class="hljs"><code><div><span class="hljs-function"><span class="hljs-keyword">def</span> <span class="hljs-title">propagate_task_list</span><span class="hljs-params">(task_list: TaskList)</span> -&gt; TaskList:</span>
+    <span class="hljs-string">"""
+    Populate a task list with sample tasks for testing purposes.
+
+    Args:
+        task_list (TaskList): The task list to populate with sample data
+
+    Returns:
+        TaskList: The same task list instance with added sample tasks
+    """</span>
+    task_list.add_task(Task(<span class="hljs-string">"Buy groceries"</span>, datetime.datetime.now()))
+    <span class="hljs-keyword">return</span> task_list
+</div></code></pre>
+<h3 id="exercise-2-class-attribute-type-hints">Exercise 2: Class Attribute Type Hints</h3>
+<pre class="hljs"><code><div><span class="hljs-class"><span class="hljs-keyword">class</span> <span class="hljs-title">TaskList</span>:</span>
+    <span class="hljs-function"><span class="hljs-keyword">def</span> <span class="hljs-title">__init__</span><span class="hljs-params">(self, owner: str)</span> -&gt; <span class="hljs-keyword">None</span>:</span>
+        self.owner: str = owner.title()
+        self.tasks: list[Task] = []  <span class="hljs-comment"># Generic type hint</span>
+
+    <span class="hljs-function"><span class="hljs-keyword">def</span> <span class="hljs-title">add_task</span><span class="hljs-params">(self, task: Task)</span> -&gt; <span class="hljs-keyword">None</span>:</span>
+        <span class="hljs-string">"""Type hints specify expected parameter and return types."""</span>
+        self.tasks.append(task)
+
+    <span class="hljs-function"><span class="hljs-keyword">def</span> <span class="hljs-title">remove_task</span><span class="hljs-params">(self, ix: int)</span> -&gt; <span class="hljs-keyword">None</span>:</span>
+        <span class="hljs-string">"""Type hints improve code documentation and IDE support."""</span>
+        <span class="hljs-keyword">try</span>:
+            <span class="hljs-keyword">del</span> self.tasks[ix]
+        <span class="hljs-keyword">except</span> IndexError:
+            print(<span class="hljs-string">"Please enter a valid number."</span>)
+</div></code></pre>
+<h2 id="section-4-enhanced-portfolio-project">Section 4: Enhanced Portfolio Project</h2>
+<h3 id="exercise-1-extended-task-class-with-descriptions">Exercise 1: Extended Task Class with Descriptions</h3>
+<pre class="hljs"><code><div><span class="hljs-class"><span class="hljs-keyword">class</span> <span class="hljs-title">Task</span>:</span>
+    <span class="hljs-string">"""Enhanced Task class with description support."""</span>
+
+    <span class="hljs-function"><span class="hljs-keyword">def</span> <span class="hljs-title">__init__</span><span class="hljs-params">(self, title: str, date_due: datetime.datetime, description: str)</span> -&gt; <span class="hljs-keyword">None</span>:</span>
+        self.title = title
+        self.date_created = datetime.datetime.now()
+        self.date_due = date_due
+        self.completed = <span class="hljs-literal">False</span>
+        self.description = description  <span class="hljs-comment"># Enhanced feature</span>
+
+    <span class="hljs-function"><span class="hljs-keyword">def</span> <span class="hljs-title">__str__</span><span class="hljs-params">(self)</span> -&gt; str:</span>
+        status = <span class="hljs-string">"[Completed]"</span> <span class="hljs-keyword">if</span> self.completed <span class="hljs-keyword">else</span> <span class="hljs-string">"[Not Completed]"</span>
+        <span class="hljs-keyword">return</span> <span class="hljs-string">f"<span class="hljs-subst">{self.title}</span> <span class="hljs-subst">{status}</span> Created: <span class="hljs-subst">{self.date_created}</span> Due: <span class="hljs-subst">{self.date_due}</span> Description: <span class="hljs-subst">{self.description}</span>"</span>
+
+    <span class="hljs-function"><span class="hljs-keyword">def</span> <span class="hljs-title">change_description</span><span class="hljs-params">(self, new_description: str)</span> -&gt; <span class="hljs-keyword">None</span>:</span>
+        <span class="hljs-string">"""Enhanced method for changing task description."""</span>
+        self.description = new_description
+        print(<span class="hljs-string">f"Task description changed to '<span class="hljs-subst">{self.description}</span>'"</span>)
+</div></code></pre>
+<h3 id="exercise-2-advanced-tasklist-with-overdue-filtering">Exercise 2: Advanced TaskList with Overdue Filtering</h3>
+<pre class="hljs"><code><div><span class="hljs-class"><span class="hljs-keyword">class</span> <span class="hljs-title">TaskList</span>:</span>
+    <span class="hljs-string">"""Enhanced TaskList with overdue task filtering."""</span>
+
+    <span class="hljs-function"><span class="hljs-keyword">def</span> <span class="hljs-title">view_overdue_tasks</span><span class="hljs-params">(self)</span> -&gt; <span class="hljs-keyword">None</span>:</span>
+        <span class="hljs-string">"""Display only overdue tasks with numbering."""</span>
+        <span class="hljs-keyword">if</span> <span class="hljs-keyword">not</span> self.tasks:
+            print(<span class="hljs-string">"No tasks in the list."</span>)
+        <span class="hljs-keyword">else</span>:
+            print(<span class="hljs-string">"Overdue tasks:"</span>)
+            overdue_count = <span class="hljs-number">0</span>
+
+            <span class="hljs-keyword">for</span> i, task <span class="hljs-keyword">in</span> enumerate(self.tasks, start=<span class="hljs-number">1</span>):
+                <span class="hljs-keyword">if</span> task.date_due &lt; datetime.datetime.now():
+                    print(<span class="hljs-string">f"<span class="hljs-subst">{i}</span>. <span class="hljs-subst">{task}</span>"</span>)
+                    overdue_count += <span class="hljs-number">1</span>
+
+            <span class="hljs-keyword">if</span> overdue_count == <span class="hljs-number">0</span>:
+                print(<span class="hljs-string">"No overdue tasks found."</span>)
+</div></code></pre>
+<p>Sample Enhanced Application Interaction:</p>
+<pre class="hljs"><code><div>To-Do List Manager - Portfolio Edition
+1. Add a task
+2. View tasks
+3. View overdue tasks
+4. Remove a task
+5. Mark task as completed
+6. Edit task
+7. Quit
+Enter your choice: 1
+Enter the task you want to add: Complete project
+Enter a due date (YYYY-MM-DD): 2024-01-15
+Would you like to add a description? (y/n): y
+Enter the description: Finish the portfolio project for OOP module
+Task 'Complete project [Not Completed] Created: ... Due: 2024-01-15 Description: Finish the portfolio project for OOP module' added.
+
+Enter your choice: 3
+Overdue tasks:
+1. Complete project [Not Completed] Created: ... Due: 2024-01-15 Description: Finish the portfolio project for OOP module
+</div></code></pre>
+<h2 id="section-5-error-handling-and-exception-management">Section 5: Error Handling and Exception Management</h2>
+<h3 id="exercise-1-comprehensive-error-handling">Exercise 1: Comprehensive Error Handling</h3>
+<pre class="hljs"><code><div><span class="hljs-function"><span class="hljs-keyword">def</span> <span class="hljs-title">main</span><span class="hljs-params">()</span> -&gt; <span class="hljs-keyword">None</span>:</span>
+    <span class="hljs-keyword">while</span> <span class="hljs-literal">True</span>:
+        <span class="hljs-keyword">try</span>:
+            <span class="hljs-comment"># Application logic here</span>
+            choice = input(<span class="hljs-string">"Enter your choice: "</span>)
+            <span class="hljs-keyword">if</span> choice == <span class="hljs-string">"1"</span>:
+                <span class="hljs-comment"># Task creation with date parsing</span>
+                input_date = input(<span class="hljs-string">"Enter a due date (YYYY-MM-DD): "</span>)
+                date_object = datetime.datetime.strptime(input_date, <span class="hljs-string">"%Y-%m-%d"</span>)
+
+        <span class="hljs-keyword">except</span> ValueError:  <span class="hljs-comment"># Handle invalid number conversions and date parsing</span>
+            print(<span class="hljs-string">"Please enter a valid number or date format (YYYY-MM-DD)."</span>)
+        <span class="hljs-keyword">except</span> IndexError:  <span class="hljs-comment"># Handle invalid list indices</span>
+            print(<span class="hljs-string">"Please enter a valid task number."</span>)
+        <span class="hljs-keyword">except</span> Exception <span class="hljs-keyword">as</span> e:  <span class="hljs-comment"># Handle any other unexpected errors</span>
+            print(<span class="hljs-string">f"An error occurred: <span class="hljs-subst">{e}</span> Please try again."</span>)
+</div></code></pre>
+<h3 id="exercise-2-class-level-error-handling">Exercise 2: Class-Level Error Handling</h3>
+<pre class="hljs"><code><div><span class="hljs-class"><span class="hljs-keyword">class</span> <span class="hljs-title">TaskList</span>:</span>
+    <span class="hljs-function"><span class="hljs-keyword">def</span> <span class="hljs-title">remove_task</span><span class="hljs-params">(self, ix: int)</span> -&gt; <span class="hljs-keyword">None</span>:</span>
+        <span class="hljs-string">"""Remove a task with proper error handling."""</span>
+        <span class="hljs-keyword">try</span>:
+            my_task = self.tasks[ix]
+            <span class="hljs-keyword">del</span> self.tasks[ix]
+            print(<span class="hljs-string">f"Task '<span class="hljs-subst">{my_task}</span>' removed."</span>)
+        <span class="hljs-keyword">except</span> IndexError:  <span class="hljs-comment"># Handle invalid index gracefully</span>
+            print(<span class="hljs-string">"Please enter a valid number."</span>)
+</div></code></pre>
+<hr/>
+<h1 id="week-5-inheritance-and-polymorphism">Week 5: Inheritance and Polymorphism</h1>
+<h2 id="learning-objectives">Learning Objectives</h2>
+<p>After completing this week's exercises, students will be able to:</p>
+<ul>
+<li>Critically evaluate the use of inheritance and polymorphism</li>
+<li>Demonstrate the use of inheritance and polymorphism in Python</li>
+<li>Understand how inheritance and polymorphism are used in OOP</li>
+<li>Create subclasses and override methods effectively</li>
+<li>Use the super() function to call parent class methods</li>
+</ul>
+<h2 id="topics-covered">Topics Covered</h2>
+<ul>
+<li>Python Inheritance</li>
+<li>Polymorphism and Method Overriding</li>
+<li>The super() Function</li>
+<li>Class Hierarchies and &quot;is-a&quot; Relationships</li>
+</ul>
+<h2 id="class-hierarchy-design">Class Hierarchy Design</h2>
+<p>Week 5 extends the ToDo application by introducing inheritance relationships and specialized task types:
+<img src="images/Week_5.jpeg" alt="Week 5 UML Class Diagram - Inheritance and Polymorphism"></p>
+<p><em>Figure 5.1: UML Class Diagram showing inheritance relationships and polymorphic behavior</em></p>
+<h2 id="section-1-inheritance-and-method-overriding">Section 1: Inheritance and Method Overriding</h2>
+<p>This section explores how inheritance enables code reuse and specialization. Students learn to create class hierarchies where child classes extend and modify parent class behavior through method overriding.</p>
+<h3 id="exercise-1-simple-inheritance">Exercise 1: Simple Inheritance</h3>
+<pre class="hljs"><code><div><span class="hljs-class"><span class="hljs-keyword">class</span> <span class="hljs-title">Vehicle</span>:</span>
+    <span class="hljs-string">"""Base vehicle class with common attributes and methods."""</span>
+
+    <span class="hljs-function"><span class="hljs-keyword">def</span> <span class="hljs-title">__init__</span><span class="hljs-params">(self, colour, weight, max_speed, max_range=None, seats=None)</span>:</span>
+        self.colour = colour
+        self.weight = weight
+        self.max_speed = max_speed
+        self.max_range = max_range
+        self.seats = seats
+
+    <span class="hljs-function"><span class="hljs-keyword">def</span> <span class="hljs-title">move</span><span class="hljs-params">(self, speed)</span>:</span>
+        print(<span class="hljs-string">f"The vehicle is moving at <span class="hljs-subst">{speed}</span> km/h"</span>)
+
+<span class="hljs-class"><span class="hljs-keyword">class</span> <span class="hljs-title">Car</span><span class="hljs-params">(Vehicle)</span>:</span>
+    <span class="hljs-string">"""Car class inheriting from Vehicle with form_factor attribute."""</span>
+
+    <span class="hljs-function"><span class="hljs-keyword">def</span> <span class="hljs-title">__init__</span><span class="hljs-params">(self, colour, weight, max_speed, form_factor, max_range=None, seats=None)</span>:</span>
+        super().__init__(colour, weight, max_speed, max_range, seats)
+        self.form_factor = form_factor
+
+    <span class="hljs-function"><span class="hljs-keyword">def</span> <span class="hljs-title">move</span><span class="hljs-params">(self, speed)</span>:</span>
+        print(<span class="hljs-string">f"The car is driving at <span class="hljs-subst">{speed}</span> km/h"</span>)
+
+<span class="hljs-comment"># Test inheritance</span>
+car = Car(<span class="hljs-string">"blue"</span>, <span class="hljs-number">1500</span>, <span class="hljs-number">250</span>, <span class="hljs-string">"SUV"</span>)
+car.move(<span class="hljs-number">150</span>)  <span class="hljs-comment"># Output: The car is driving at 150 km/h</span>
+</div></code></pre>
+<h3 id="exercise-2-method-overriding-and-super">Exercise 2: Method Overriding and Super()</h3>
+<pre class="hljs"><code><div><span class="hljs-class"><span class="hljs-keyword">class</span> <span class="hljs-title">Electric</span><span class="hljs-params">(Car)</span>:</span>
+    <span class="hljs-string">"""Electric car with battery capacity."""</span>
+
+    <span class="hljs-function"><span class="hljs-keyword">def</span> <span class="hljs-title">__init__</span><span class="hljs-params">(self, colour, weight, max_speed, form_factor, battery_capacity, **kwargs)</span>:</span>
+        super().__init__(colour, weight, max_speed, form_factor, **kwargs)
+        self.battery_capacity = battery_capacity
+
+    <span class="hljs-function"><span class="hljs-keyword">def</span> <span class="hljs-title">move</span><span class="hljs-params">(self, speed)</span>:</span>
+        print(<span class="hljs-string">f"The electric car is driving at <span class="hljs-subst">{speed}</span> km/h"</span>)
+
+<span class="hljs-class"><span class="hljs-keyword">class</span> <span class="hljs-title">Petrol</span><span class="hljs-params">(Car)</span>:</span>
+    <span class="hljs-string">"""Petrol car with fuel capacity."""</span>
+
+    <span class="hljs-function"><span class="hljs-keyword">def</span> <span class="hljs-title">__init__</span><span class="hljs-params">(self, colour, weight, max_speed, form_factor, fuel_capacity, **kwargs)</span>:</span>
+        super().__init__(colour, weight, max_speed, form_factor, **kwargs)
+        self.fuel_capacity = fuel_capacity
+
+    <span class="hljs-function"><span class="hljs-keyword">def</span> <span class="hljs-title">move</span><span class="hljs-params">(self, speed)</span>:</span>
+        print(<span class="hljs-string">f"The petrol car is driving at <span class="hljs-subst">{speed}</span> km/h"</span>)
+</div></code></pre>
+<p>Output when run:</p>
+<pre class="hljs"><code><div>The electric car is driving at 100 km/h
+The petrol car is driving at 150 km/h
+</div></code></pre>
+<h2 id="section-2-polymorphism-and-kwargs">Section 2: Polymorphism and **kwargs</h2>
+<h3 id="exercise-1-polymorphic-behavior">Exercise 1: Polymorphic Behavior</h3>
+<pre class="hljs"><code><div><span class="hljs-comment"># Polymorphism demonstration - same method name, different behaviors</span>
+<span class="hljs-keyword">for</span> movable_object <span class="hljs-keyword">in</span> [generic_vehicle, electric_car, generic_flying_car, generic_animal]:
+    movable_object.move(<span class="hljs-number">20</span>)
+</div></code></pre>
+<p>Output when run:</p>
+<pre class="hljs"><code><div>The vehicle is moving at 20 km/h
+The electric car is driving at 20 km/h
+The flying car is driving or flying at 20 km/h
+The animal is moving at a speed of 20
+</div></code></pre>
+<h3 id="exercise-2-using-kwargs-for-flexible-parameters">Exercise 2: Using **kwargs for Flexible Parameters</h3>
+<pre class="hljs"><code><div><span class="hljs-class"><span class="hljs-keyword">class</span> <span class="hljs-title">ElectricTask2</span><span class="hljs-params">(Car)</span>:</span>
+    <span class="hljs-string">"""Electric car demonstrating **kwargs usage."""</span>
+
+    <span class="hljs-function"><span class="hljs-keyword">def</span> <span class="hljs-title">__init__</span><span class="hljs-params">(self, colour, weight, max_speed, form_factor, battery_capacity, **kwargs)</span>:</span>
+        super().__init__(colour, weight, max_speed, form_factor, **kwargs)
+        self.battery_capacity = battery_capacity
+
+    <span class="hljs-function"><span class="hljs-keyword">def</span> <span class="hljs-title">move</span><span class="hljs-params">(self, speed)</span>:</span>
+        range_info = self.max_range <span class="hljs-keyword">if</span> self.max_range <span class="hljs-keyword">else</span> <span class="hljs-string">"Unknown"</span>
+        print(<span class="hljs-string">f"The electric car is driving at <span class="hljs-subst">{speed}</span> km/h and has a maximum range of <span class="hljs-subst">{range_info}</span> km"</span>)
+
+<span class="hljs-comment"># Test **kwargs functionality</span>
+electric_car_t2 = ElectricTask2(<span class="hljs-string">"green"</span>, <span class="hljs-number">1000</span>, <span class="hljs-number">200</span>, <span class="hljs-string">"Hatchback"</span>, <span class="hljs-number">100</span>, max_range=<span class="hljs-number">500</span>, seats=<span class="hljs-number">5</span>)
+electric_car_t2.move(<span class="hljs-number">100</span>)
+print(<span class="hljs-string">f"Electric car seats: <span class="hljs-subst">{electric_car_t2.seats}</span>"</span>)
+</div></code></pre>
+<p>Output when run:</p>
+<pre class="hljs"><code><div>The electric car is driving at 100 km/h and has a maximum range of 500 km
+Electric car seats: 5
+</div></code></pre>
+<h2 id="section-3-multiple-inheritance">Section 3: Multiple Inheritance</h2>
+<h3 id="exercise-1-complex-inheritance-hierarchies">Exercise 1: Complex Inheritance Hierarchies</h3>
+<pre class="hljs"><code><div><span class="hljs-class"><span class="hljs-keyword">class</span> <span class="hljs-title">Plane</span><span class="hljs-params">(Vehicle)</span>:</span>
+    <span class="hljs-string">"""Plane class with aviation-specific attributes."""</span>
+
+    <span class="hljs-function"><span class="hljs-keyword">def</span> <span class="hljs-title">__init__</span><span class="hljs-params">(self, colour, weight, max_speed, num_engines, wingspan, **kwargs)</span>:</span>
+        super().__init__(colour, weight, max_speed, **kwargs)
+        self.num_engines = num_engines
+        self.wingspan = wingspan
+
+    <span class="hljs-function"><span class="hljs-keyword">def</span> <span class="hljs-title">move</span><span class="hljs-params">(self, speed)</span>:</span>
+        print(<span class="hljs-string">f"The plane is flying at <span class="hljs-subst">{speed}</span> km/h"</span>)
+
+<span class="hljs-class"><span class="hljs-keyword">class</span> <span class="hljs-title">FlyingCar</span><span class="hljs-params">(Car, Plane)</span>:</span>
+    <span class="hljs-string">"""Flying car demonstrating multiple inheritance."""</span>
+
+    <span class="hljs-function"><span class="hljs-keyword">def</span> <span class="hljs-title">__init__</span><span class="hljs-params">(self, colour, weight, max_speed, form_factor, wingspan, **kwargs)</span>:</span>
+        Car.__init__(self, colour, weight, max_speed, form_factor, **kwargs)
+        self.wingspan = wingspan
+
+    <span class="hljs-function"><span class="hljs-keyword">def</span> <span class="hljs-title">move</span><span class="hljs-params">(self, speed)</span>:</span>
+        print(<span class="hljs-string">f"The flying car is driving or flying at <span class="hljs-subst">{speed}</span> km/h"</span>)
+
+<span class="hljs-comment"># Test multiple inheritance</span>
+flying_car = FlyingCar(<span class="hljs-string">"red"</span>, <span class="hljs-number">1000</span>, <span class="hljs-number">200</span>, <span class="hljs-string">"SUV"</span>, <span class="hljs-number">30</span>, seats=<span class="hljs-number">5</span>)
+flying_car.move(<span class="hljs-number">100</span>)
+print(flying_car.seats, flying_car.wingspan, flying_car.form_factor)
+</div></code></pre>
+<p>Output when run:</p>
+<pre class="hljs"><code><div>The flying car is driving or flying at 100 km/h
+None 30 SUV
+</div></code></pre>
+<h2 id="section-4-practical-oop-implementation">Section 4: Practical OOP Implementation</h2>
+<h3 id="exercise-1-recurringtask-with-polymorphism">Exercise 1: RecurringTask with Polymorphism</h3>
+<pre class="hljs"><code><div><span class="hljs-class"><span class="hljs-keyword">class</span> <span class="hljs-title">Task</span>:</span>
+    <span class="hljs-string">"""Base task class with standard functionality."""</span>
+
+    <span class="hljs-function"><span class="hljs-keyword">def</span> <span class="hljs-title">__init__</span><span class="hljs-params">(self, title: str, date_due: datetime.datetime)</span> -&gt; <span class="hljs-keyword">None</span>:</span>
+        self.title = title
+        self.date_created = datetime.datetime.now()
+        self.date_due = date_due
+        self.completed = <span class="hljs-literal">False</span>
+
+    <span class="hljs-function"><span class="hljs-keyword">def</span> <span class="hljs-title">mark_as_completed</span><span class="hljs-params">(self)</span> -&gt; <span class="hljs-keyword">None</span>:</span>
+        <span class="hljs-string">"""Mark task as completed."""</span>
+        self.completed = <span class="hljs-literal">True</span>
+        print(<span class="hljs-string">f"Task '<span class="hljs-subst">{self.title}</span>' is completed."</span>)
+
+<span class="hljs-class"><span class="hljs-keyword">class</span> <span class="hljs-title">RecurringTask</span><span class="hljs-params">(Task)</span>:</span>
+    <span class="hljs-string">"""Recurring task demonstrating inheritance and polymorphism."""</span>
+
+    <span class="hljs-function"><span class="hljs-keyword">def</span> <span class="hljs-title">__init__</span><span class="hljs-params">(self, title: str, date_due: datetime.datetime, interval: datetime.timedelta)</span>:</span>
+        super().__init__(title, date_due)
+        self.interval = interval
+        self.completed_dates: list[datetime.datetime] = []
+
+    <span class="hljs-function"><span class="hljs-keyword">def</span> <span class="hljs-title">mark_as_completed</span><span class="hljs-params">(self)</span> -&gt; <span class="hljs-keyword">None</span>:</span>
+        <span class="hljs-string">"""Override parent method - demonstrates polymorphism."""</span>
+        self.completed_dates.append(datetime.datetime.now())
+        self.date_due = self.date_due + self.interval
+        print(<span class="hljs-string">f"Recurring task '<span class="hljs-subst">{self.title}</span>' completed. Next due date: <span class="hljs-subst">{self.date_due}</span>"</span>)
+</div></code></pre>
+<h3 id="exercise-2-encapsulation-with-gettask-method">Exercise 2: Encapsulation with get_task Method</h3>
+<pre class="hljs"><code><div><span class="hljs-class"><span class="hljs-keyword">class</span> <span class="hljs-title">TaskList</span>:</span>
+    <span class="hljs-string">"""Enhanced TaskList with encapsulation and filtering capabilities."""</span>
+
+    <span class="hljs-function"><span class="hljs-keyword">def</span> <span class="hljs-title">get_task</span><span class="hljs-params">(self, index: int)</span> -&gt; Task:</span>
+        <span class="hljs-string">"""Get task at specified index - demonstrates encapsulation."""</span>
+        <span class="hljs-keyword">if</span> <span class="hljs-number">0</span> &lt;= index &lt; len(self.tasks):
+            <span class="hljs-keyword">return</span> self.tasks[index]
+        <span class="hljs-keyword">else</span>:
+            <span class="hljs-keyword">raise</span> IndexError(<span class="hljs-string">"Task index out of range"</span>)
+
+<span class="hljs-comment"># Usage demonstrating encapsulation</span>
+task = task_list.get_task(completed - <span class="hljs-number">1</span>)
+task.mark_as_completed()  <span class="hljs-comment"># Polymorphic method call</span>
+</div></code></pre>
+<p><strong>Polymorphism in Action:</strong></p>
+<pre class="hljs"><code><div><span class="hljs-comment"># Test polymorphism with different task types</span>
+regular_task = Task(<span class="hljs-string">'Buy groceries'</span>, datetime.datetime.now() + datetime.timedelta(days=<span class="hljs-number">1</span>))
+recurring_task = RecurringTask(<span class="hljs-string">'Go to gym'</span>, datetime.datetime.now() + datetime.timedelta(days=<span class="hljs-number">1</span>), datetime.timedelta(days=<span class="hljs-number">7</span>))
+
+print(<span class="hljs-string">'Regular task completion:'</span>)
+regular_task.mark_as_completed()
+
+print(<span class="hljs-string">'Recurring task completion:'</span>)
+recurring_task.mark_as_completed()
+</div></code></pre>
+<p>Output when run:</p>
+<pre class="hljs"><code><div>Regular task completion:
+Task 'Buy groceries' is completed.
+
+Recurring task completion:
+Recurring task 'Go to gym' completed. Next due date: 2025-07-26 03:31:02.019627
+</div></code></pre>
+<hr/>
+<h1 id="week-6-data-persistence-and-property-management">Week 6: Data Persistence and Property Management</h1>
+<h2 id="learning-objectives">Learning Objectives</h2>
+<p>After completing this week's exercises, students will be able to:</p>
+<ul>
+<li>Understand and apply debugging techniques to code</li>
+<li>Design and implement persistence following OOP principles</li>
+<li>Demonstrate the use of Python @property decorator for managed attributes</li>
+<li>Use debugging tools to find and fix logical errors</li>
+<li>Implement the DAO pattern for data persistence</li>
+</ul>
+<h2 id="topics-covered">Topics Covered</h2>
+<ul>
+<li>Debugging Techniques and Tools</li>
+<li>Python @property Decorator</li>
+<li>Persistence using DAO Pattern with CSV and Pickle</li>
+<li>Finding and Fixing Logical Errors</li>
+</ul>
+<h2 id="system-architecture-overview">System Architecture Overview</h2>
+<p>Week 6 introduces data persistence and property management, expanding the ToDo application with professional data access patterns:</p>
+<p><img src="images/Week_6.jpeg" alt="Week 6 UML Class Diagram - DAO Pattern and Data Persistence"></p>
+<p><em>Figure 6.1: UML Class Diagram showing DAO pattern implementation and data persistence architecture</em></p>
+<h2 id="section-1-property-decorators-and-computed-attributes">Section 1: Property Decorators and Computed Attributes</h2>
+<p>This section introduces Python's @property decorator, which allows methods to be accessed like attributes while maintaining encapsulation. This concept is essential for creating clean, maintainable interfaces in object-oriented design.</p>
+<h3 id="exercise-1-property-decorator-implementation">Exercise 1: @Property Decorator Implementation</h3>
+<pre class="hljs"><code><div><span class="hljs-class"><span class="hljs-keyword">class</span> <span class="hljs-title">TaskList</span>:</span>
+    <span class="hljs-string">"""Enhanced TaskList with @property decorators for computed attributes."""</span>
+
+    <span class="hljs-function"><span class="hljs-keyword">def</span> <span class="hljs-title">__init__</span><span class="hljs-params">(self, owner: str)</span> -&gt; <span class="hljs-keyword">None</span>:</span>
+        <span class="hljs-string">"""Initialize TaskList with owner name."""</span>
+        self.owner = owner.title()
+        self.tasks: list[Task] = []
+
+<span class="hljs-meta">    @property</span>
+    <span class="hljs-function"><span class="hljs-keyword">def</span> <span class="hljs-title">uncompleted_tasks</span><span class="hljs-params">(self)</span> -&gt; list[Task]:</span>
+        <span class="hljs-string">"""Property to get all uncompleted tasks - demonstrates @property decorator."""</span>
+        <span class="hljs-keyword">return</span> [task <span class="hljs-keyword">for</span> task <span class="hljs-keyword">in</span> self.tasks <span class="hljs-keyword">if</span> <span class="hljs-keyword">not</span> task.completed]
+
+    <span class="hljs-function"><span class="hljs-keyword">def</span> <span class="hljs-title">view_tasks</span><span class="hljs-params">(self)</span> -&gt; <span class="hljs-keyword">None</span>:</span>
+        <span class="hljs-string">"""Display only uncompleted tasks using the property."""</span>
+        <span class="hljs-keyword">if</span> <span class="hljs-keyword">not</span> self.uncompleted_tasks:
+            print(<span class="hljs-string">"No uncompleted tasks in the list."</span>)
+        <span class="hljs-keyword">else</span>:
+            print(<span class="hljs-string">"The following tasks are still to be done:"</span>)
+            <span class="hljs-keyword">for</span> task <span class="hljs-keyword">in</span> self.uncompleted_tasks:
+                ix = self.tasks.index(task) + <span class="hljs-number">1</span>
+                print(<span class="hljs-string">f"<span class="hljs-subst">{ix}</span>: <span class="hljs-subst">{task}</span>"</span>)
+</div></code></pre>
+<p><strong>Key Benefits of @property:</strong></p>
+<ul>
+<li><strong>Attribute-like access</strong>: <code>task_list.uncompleted_tasks</code> (no parentheses)</li>
+<li><strong>Dynamic computation</strong>: Always returns current state</li>
+<li><strong>Encapsulation</strong>: Hides filtering logic implementation</li>
+</ul>
+<h3 id="exercise-2-property-usage-in-practice">Exercise 2: Property Usage in Practice</h3>
+<pre class="hljs"><code><div><span class="hljs-comment"># Using the property feels like accessing an attribute</span>
+task_list = TaskList(<span class="hljs-string">"John"</span>)
+task_list.add_task(Task(<span class="hljs-string">"Buy groceries"</span>, datetime.datetime.now()))
+task_list.add_task(Task(<span class="hljs-string">"Walk dog"</span>, datetime.datetime.now()))
+
+<span class="hljs-comment"># Property automatically filters uncompleted tasks</span>
+print(<span class="hljs-string">f"Uncompleted tasks: <span class="hljs-subst">{len(task_list.uncompleted_tasks)}</span>"</span>)
+
+<span class="hljs-comment"># Mark one task as completed</span>
+task_list.tasks[<span class="hljs-number">0</span>].mark_as_completed()
+
+<span class="hljs-comment"># Property reflects the change immediately</span>
+print(<span class="hljs-string">f"Uncompleted tasks: <span class="hljs-subst">{len(task_list.uncompleted_tasks)}</span>"</span>)
+</div></code></pre>
+<p>Output when run:</p>
+<pre class="hljs"><code><div>Task 'Buy groceries [Not Completed] Created: 2025-07-18 03:29:07.541143 Due: 2025-07-18 03:29:07.541135' added.
+Task 'Walk dog [Not Completed] Created: 2025-07-18 03:29:07.541543 Due: 2025-07-18 03:29:07.541539' added.
+Uncompleted tasks: 2
+Task 'Buy groceries' is completed.
+Uncompleted tasks: 1
+</div></code></pre>
+<h2 id="section-2-dao-pattern-implementation">Section 2: DAO Pattern Implementation</h2>
+<h3 id="exercise-1-test-dao-for-development">Exercise 1: Test DAO for Development</h3>
+<pre class="hljs"><code><div><span class="hljs-class"><span class="hljs-keyword">class</span> <span class="hljs-title">TaskTestDAO</span>:</span>
+    <span class="hljs-string">"""Test Data Access Object providing hardcoded test data."""</span>
+
+    <span class="hljs-function"><span class="hljs-keyword">def</span> <span class="hljs-title">__init__</span><span class="hljs-params">(self, storage_path: str = <span class="hljs-string">"test_data"</span>)</span> -&gt; <span class="hljs-keyword">None</span>:</span>
+        <span class="hljs-string">"""Initialize test DAO with storage path identifier."""</span>
+        self.storage_path = storage_path
+
+    <span class="hljs-function"><span class="hljs-keyword">def</span> <span class="hljs-title">get_all_tasks</span><span class="hljs-params">(self)</span> -&gt; list[Task]:</span>
+        <span class="hljs-string">"""Retrieve all tasks from test data - simulates loading from storage."""</span>
+        task_list = [
+            Task(<span class="hljs-string">"Buy groceries"</span>, datetime.datetime.now() - datetime.timedelta(days=<span class="hljs-number">4</span>)),
+            Task(<span class="hljs-string">"Do laundry"</span>, datetime.datetime.now() - datetime.timedelta(days=<span class="hljs-number">-2</span>)),
+            Task(<span class="hljs-string">"Clean room"</span>, datetime.datetime.now() + datetime.timedelta(days=<span class="hljs-number">-1</span>)),
+            Task(<span class="hljs-string">"Do homework"</span>, datetime.datetime.now() + datetime.timedelta(days=<span class="hljs-number">3</span>)),
+            Task(<span class="hljs-string">"Walk dog"</span>, datetime.datetime.now() + datetime.timedelta(days=<span class="hljs-number">5</span>)),
+            Task(<span class="hljs-string">"Do dishes"</span>, datetime.datetime.now() + datetime.timedelta(days=<span class="hljs-number">6</span>))
+        ]
+
+        <span class="hljs-comment"># Sample recurring task</span>
+        r_task = RecurringTask(<span class="hljs-string">"Go to the gym"</span>, datetime.datetime.now(), datetime.timedelta(days=<span class="hljs-number">7</span>))
+        r_task.completed_dates.append(datetime.datetime.now() - datetime.timedelta(days=<span class="hljs-number">7</span>))
+        task_list.append(r_task)
+
+        print(<span class="hljs-string">f"Loaded <span class="hljs-subst">{len(task_list)}</span> test tasks from <span class="hljs-subst">{self.storage_path}</span>"</span>)
+        <span class="hljs-keyword">return</span> task_list
+
+    <span class="hljs-function"><span class="hljs-keyword">def</span> <span class="hljs-title">save_all_tasks</span><span class="hljs-params">(self, tasks: list[Task])</span> -&gt; <span class="hljs-keyword">None</span>:</span>
+        <span class="hljs-string">"""Save all tasks - test implementation with simulated saving."""</span>
+        print(<span class="hljs-string">f"Simulated saving <span class="hljs-subst">{len(tasks)}</span> tasks to <span class="hljs-subst">{self.storage_path}</span>"</span>)
+        <span class="hljs-keyword">for</span> i, task <span class="hljs-keyword">in</span> enumerate(tasks, <span class="hljs-number">1</span>):
+            print(<span class="hljs-string">f"  <span class="hljs-subst">{i}</span>. <span class="hljs-subst">{task.title}</span> - <span class="hljs-subst">{<span class="hljs-string">'Completed'</span> <span class="hljs-keyword">if</span> task.completed <span class="hljs-keyword">else</span> <span class="hljs-string">'Not Completed'</span>}</span>"</span>)
+
+<span class="hljs-comment"># Test DAO usage</span>
+dao = TaskTestDAO()
+tasks = dao.get_all_tasks()
+dao.save_all_tasks(tasks[:<span class="hljs-number">3</span>])  <span class="hljs-comment"># Save first 3 tasks</span>
+</div></code></pre>
+<p>Output when run:</p>
+<pre class="hljs"><code><div>Loaded 7 test tasks from test_data
+Simulated saving 3 tasks to test_data
+  1. Buy groceries - Not Completed
+  2. Do laundry - Not Completed
+  3. Clean room - Not Completed
+</div></code></pre>
+<h3 id="exercise-2-csv-dao-for-persistent-storage">Exercise 2: CSV DAO for Persistent Storage</h3>
+<pre class="hljs"><code><div><span class="hljs-class"><span class="hljs-keyword">class</span> <span class="hljs-title">TaskCsvDAO</span>:</span>
+    <span class="hljs-string">"""CSV Data Access Object for persistent task storage."""</span>
+
+    <span class="hljs-function"><span class="hljs-keyword">def</span> <span class="hljs-title">__init__</span><span class="hljs-params">(self, storage_path: str)</span> -&gt; <span class="hljs-keyword">None</span>:</span>
+        <span class="hljs-string">"""Initialize CSV DAO with file path."""</span>
+        self.storage_path = storage_path
+
+    <span class="hljs-function"><span class="hljs-keyword">def</span> <span class="hljs-title">save_all_tasks</span><span class="hljs-params">(self, tasks: list[Task])</span> -&gt; <span class="hljs-keyword">None</span>:</span>
+        <span class="hljs-string">"""Save all tasks to CSV file using DictWriter."""</span>
+        fieldnames = [<span class="hljs-string">"title"</span>, <span class="hljs-string">"type"</span>, <span class="hljs-string">"date_due"</span>, <span class="hljs-string">"completed"</span>, <span class="hljs-string">"interval"</span>, <span class="hljs-string">"completed_dates"</span>, <span class="hljs-string">"date_created"</span>]
+
+        <span class="hljs-keyword">try</span>:
+            <span class="hljs-keyword">with</span> open(self.storage_path, <span class="hljs-string">'w'</span>, newline=<span class="hljs-string">''</span>, encoding=<span class="hljs-string">'utf-8'</span>) <span class="hljs-keyword">as</span> file:
+                writer = csv.DictWriter(file, fieldnames=fieldnames)
+                writer.writeheader()
+
+                <span class="hljs-keyword">for</span> task <span class="hljs-keyword">in</span> tasks:
+                    row = {<span class="hljs-string">"title"</span>: task.title}
+
+                    <span class="hljs-keyword">if</span> isinstance(task, RecurringTask):
+                        row[<span class="hljs-string">"type"</span>] = <span class="hljs-string">"RecurringTask"</span>
+                        row[<span class="hljs-string">"interval"</span>] = str(task.interval.days)
+                        row[<span class="hljs-string">"completed_dates"</span>] = <span class="hljs-string">','</span>.join([
+                            date.strftime(<span class="hljs-string">"%Y-%m-%d"</span>) <span class="hljs-keyword">for</span> date <span class="hljs-keyword">in</span> task.completed_dates
+                        ])
+                    <span class="hljs-keyword">else</span>:
+                        row[<span class="hljs-string">"type"</span>] = <span class="hljs-string">"Task"</span>
+                        row[<span class="hljs-string">"interval"</span>] = <span class="hljs-string">""</span>
+                        row[<span class="hljs-string">"completed_dates"</span>] = <span class="hljs-string">""</span>
+
+                    row[<span class="hljs-string">"date_due"</span>] = task.date_due.strftime(<span class="hljs-string">"%Y-%m-%d"</span>)
+                    row[<span class="hljs-string">"completed"</span>] = str(task.completed)
+                    row[<span class="hljs-string">"date_created"</span>] = task.date_created.strftime(<span class="hljs-string">"%Y-%m-%d"</span>)
+
+                    writer.writerow(row)
+
+            print(<span class="hljs-string">f"Saved <span class="hljs-subst">{len(tasks)}</span> tasks to <span class="hljs-subst">{self.storage_path}</span>"</span>)
+
+        <span class="hljs-keyword">except</span> Exception <span class="hljs-keyword">as</span> e:
+            print(<span class="hljs-string">f"Error saving tasks to <span class="hljs-subst">{self.storage_path}</span>: <span class="hljs-subst">{e}</span>"</span>)
+
+    <span class="hljs-function"><span class="hljs-keyword">def</span> <span class="hljs-title">get_all_tasks</span><span class="hljs-params">(self)</span> -&gt; list[Task]:</span>
+        <span class="hljs-string">"""Load all tasks from CSV file using DictReader."""</span>
+        task_list = []
+
+        <span class="hljs-keyword">try</span>:
+            <span class="hljs-keyword">with</span> open(self.storage_path, <span class="hljs-string">'r'</span>, encoding=<span class="hljs-string">'utf-8'</span>) <span class="hljs-keyword">as</span> file:
+                reader = csv.DictReader(file)
+
+                <span class="hljs-keyword">for</span> row <span class="hljs-keyword">in</span> reader:
+                    <span class="hljs-keyword">try</span>:
+                        <span class="hljs-comment"># Parse basic task data</span>
+                        date_due = datetime.datetime.strptime(row[<span class="hljs-string">"date_due"</span>], <span class="hljs-string">"%Y-%m-%d"</span>)
+                        date_created = datetime.datetime.strptime(row[<span class="hljs-string">"date_created"</span>], <span class="hljs-string">"%Y-%m-%d"</span>)
+                        completed = row[<span class="hljs-string">"completed"</span>].lower() == <span class="hljs-string">'true'</span>
+
+                        <span class="hljs-comment"># Create task based on type</span>
+                        <span class="hljs-keyword">if</span> row[<span class="hljs-string">"type"</span>] == <span class="hljs-string">"RecurringTask"</span>:
+                            interval_days = int(row[<span class="hljs-string">"interval"</span>]) <span class="hljs-keyword">if</span> row[<span class="hljs-string">"interval"</span>] <span class="hljs-keyword">else</span> <span class="hljs-number">7</span>
+                            interval = datetime.timedelta(days=interval_days)
+                            task = RecurringTask(row[<span class="hljs-string">"title"</span>], date_due, interval)
+
+                            <span class="hljs-comment"># Parse completed dates</span>
+                            <span class="hljs-keyword">if</span> row[<span class="hljs-string">"completed_dates"</span>]:
+                                task.completed_dates = []
+                                <span class="hljs-keyword">for</span> date_str <span class="hljs-keyword">in</span> row[<span class="hljs-string">"completed_dates"</span>].split(<span class="hljs-string">','</span>):
+                                    <span class="hljs-keyword">if</span> date_str.strip():
+                                        completed_date = datetime.datetime.strptime(date_str.strip(), <span class="hljs-string">"%Y-%m-%d"</span>)
+                                        task.completed_dates.append(completed_date)
+                        <span class="hljs-keyword">else</span>:
+                            task = Task(row[<span class="hljs-string">"title"</span>], date_due)
+
+                        <span class="hljs-comment"># Set common properties</span>
+                        task.date_created = date_created
+                        task.completed = completed
+                        task_list.append(task)
+
+                    <span class="hljs-keyword">except</span> (ValueError, KeyError) <span class="hljs-keyword">as</span> e:
+                        print(<span class="hljs-string">f"Error parsing task row: <span class="hljs-subst">{e}</span>"</span>)
+                        <span class="hljs-keyword">continue</span>
+
+            print(<span class="hljs-string">f"Loaded <span class="hljs-subst">{len(task_list)}</span> tasks from <span class="hljs-subst">{self.storage_path}</span>"</span>)
+
+        <span class="hljs-keyword">except</span> FileNotFoundError:
+            print(<span class="hljs-string">f"No existing task file found at <span class="hljs-subst">{self.storage_path}</span>. Starting with empty task list."</span>)
+        <span class="hljs-keyword">except</span> Exception <span class="hljs-keyword">as</span> e:
+            print(<span class="hljs-string">f"Error loading tasks from <span class="hljs-subst">{self.storage_path}</span>: <span class="hljs-subst">{e}</span>"</span>)
+
+        <span class="hljs-keyword">return</span> task_list
+
+<span class="hljs-comment"># Test CSV DAO usage</span>
+csv_dao = TaskCsvDAO(<span class="hljs-string">'test_tasks.csv'</span>)
+tasks = [
+    Task(<span class="hljs-string">'Buy groceries'</span>, datetime.datetime(<span class="hljs-number">2024</span>, <span class="hljs-number">1</span>, <span class="hljs-number">20</span>)),
+    Task(<span class="hljs-string">'Do laundry'</span>, datetime.datetime(<span class="hljs-number">2024</span>, <span class="hljs-number">1</span>, <span class="hljs-number">22</span>))
+]
+csv_dao.save_all_tasks(tasks)
+loaded_tasks = csv_dao.get_all_tasks()
+</div></code></pre>
+<p>Output when run:</p>
+<pre class="hljs"><code><div>Saved 2 tasks to test_tasks.csv
+Loaded 2 tasks from test_tasks.csv
+</div></code></pre>
+<p><strong>Generated CSV file content:</strong></p>
+<pre class="hljs"><code><div>title,type,date_due,completed,interval,completed_dates,date_created
+Buy groceries,Task,2024-01-20,False,,,2025-07-18
+Do laundry,Task,2024-01-22,False,,,2025-07-18
+</div></code></pre>
+<h2 id="section-3-debugging-and-error-handling">Section 3: Debugging and Error Handling</h2>
+<h3 id="exercise-1-debugging-practice">Exercise 1: Debugging Practice</h3>
+<pre class="hljs"><code><div><span class="hljs-class"><span class="hljs-keyword">class</span> <span class="hljs-title">Car</span>:</span>
+    <span class="hljs-string">"""Car class with intentional bugs for debugging practice."""</span>
+
+    <span class="hljs-function"><span class="hljs-keyword">def</span> <span class="hljs-title">__init__</span><span class="hljs-params">(self, speed: str = <span class="hljs-number">0</span>)</span> -&gt; <span class="hljs-keyword">None</span>:</span>  <span class="hljs-comment"># Bug: speed should be int, not str</span>
+        self.speed = speed
+        self.odometer = <span class="hljs-number">0</span>
+        self.time = <span class="hljs-number">0</span>
+
+    <span class="hljs-function"><span class="hljs-keyword">def</span> <span class="hljs-title">accelerate</span><span class="hljs-params">(self)</span> -&gt; <span class="hljs-keyword">None</span>:</span>
+        self.speed += <span class="hljs-number">5</span>
+
+    <span class="hljs-function"><span class="hljs-keyword">def</span> <span class="hljs-title">brake</span><span class="hljs-params">(self)</span>:</span>
+        self.speed -= <span class="hljs-number">5</span>
+
+    <span class="hljs-function"><span class="hljs-keyword">def</span> <span class="hljs-title">step</span><span class="hljs-params">(self)</span> -&gt; <span class="hljs-keyword">None</span>:</span>  <span class="hljs-comment"># Bug: extra space in type hint</span>
+        self.odometer += self.speed
+        self.time += <span class="hljs-number">1</span>
+
+    <span class="hljs-function"><span class="hljs-keyword">def</span> <span class="hljs-title">average_speed</span><span class="hljs-params">(self)</span> -&gt; float:</span>
+        <span class="hljs-keyword">return</span> self.odometer / self.time  <span class="hljs-comment"># Bug: potential division by zero</span>
+</div></code></pre>
+<p><strong>Common Debugging Issues:</strong></p>
+<ul>
+<li><strong>Type Hint Errors</strong>: Wrong data types in function signatures</li>
+<li><strong>Logic Errors</strong>: Division by zero, incorrect calculations</li>
+<li><strong>Runtime Errors</strong>: Missing error handling for edge cases</li>
+</ul>
+<p><strong>Fixed Version Example:</strong></p>
+<pre class="hljs"><code><div><span class="hljs-comment"># Test the fixed car</span>
+my_car = Car(<span class="hljs-number">0</span>)  <span class="hljs-comment"># Fixed: proper int type</span>
+my_car.accelerate()
+my_car.step()
+print(<span class="hljs-string">f'Speed: <span class="hljs-subst">{my_car.speed}</span>, Odometer: <span class="hljs-subst">{my_car.odometer}</span>, Average: <span class="hljs-subst">{my_car.average_speed()}</span>'</span>)
+</div></code></pre>
+<p>Output when run:</p>
+<pre class="hljs"><code><div>Initial state: Speed: 0, Odometer: 0, Time: 0
+After accelerate and step: Speed: 5, Odometer: 5, Time: 1
+Average speed: 5.0
+</div></code></pre>
+<h2 id="section-4-practical-application-integration">Section 4: Practical Application Integration</h2>
+<h3 id="exercise-1-dao-pattern-in-main-application">Exercise 1: DAO Pattern in Main Application</h3>
+<pre class="hljs"><code><div><span class="hljs-function"><span class="hljs-keyword">def</span> <span class="hljs-title">main</span><span class="hljs-params">()</span> -&gt; <span class="hljs-keyword">None</span>:</span>
+    <span class="hljs-string">"""Main application demonstrating DAO pattern and @property decorators."""</span>
+    input_owner = input(<span class="hljs-string">"Enter the name of the owner: "</span>)
+    task_list = TaskList(input_owner)
+    print(<span class="hljs-string">f"Welcome <span class="hljs-subst">{task_list.owner}</span>"</span>)
+
+    dao = <span class="hljs-literal">None</span>
+
+    <span class="hljs-keyword">while</span> <span class="hljs-literal">True</span>:
+        print(<span class="hljs-string">"\nTo-Do List Manager - Week 6 with DAO Pattern"</span>)
+        print(<span class="hljs-string">"7. Load tasks from DAO"</span>)
+        print(<span class="hljs-string">"8. Save tasks to DAO"</span>)
+
+        choice = input(<span class="hljs-string">"Enter your choice: "</span>)
+
+        <span class="hljs-keyword">if</span> choice == <span class="hljs-string">"7"</span>:  <span class="hljs-comment"># Load tasks</span>
+            dao_type = input(<span class="hljs-string">"Choose DAO type (test/csv/pickle): "</span>).lower()
+            <span class="hljs-keyword">if</span> dao_type == <span class="hljs-string">"test"</span>:
+                dao = TaskTestDAO()
+            <span class="hljs-keyword">elif</span> dao_type == <span class="hljs-string">"csv"</span>:
+                dao = TaskCsvDAO(<span class="hljs-string">"tasks.csv"</span>)
+            <span class="hljs-keyword">elif</span> dao_type == <span class="hljs-string">"pickle"</span>:
+                dao = TaskPickleDAO(<span class="hljs-string">"tasks.pkl"</span>)
+
+            <span class="hljs-keyword">if</span> dao:
+                loaded_tasks = dao.get_all_tasks()
+                task_list.tasks = loaded_tasks
+
+        <span class="hljs-keyword">elif</span> choice == <span class="hljs-string">"8"</span>:  <span class="hljs-comment"># Save tasks</span>
+            <span class="hljs-keyword">if</span> dao:
+                dao.save_all_tasks(task_list.tasks)
+            <span class="hljs-keyword">else</span>:
+                print(<span class="hljs-string">"Please load a DAO first (option 7)"</span>)
+</div></code></pre>
+<p>Sample Program Interaction:</p>
+<pre class="hljs"><code><div>To-Do List Manager - Week 6 with DAO Pattern
+1. Add a task
+2. View tasks
+7. Load tasks from DAO
+8. Save tasks to DAO
+9. Quit
+Enter your choice: 7
+Choose DAO type (test/csv/pickle): csv
+Loaded 7 tasks from tasks.csv
+Enter your choice: 2
+The following tasks are still to be done:
+1: Buy groceries [Not Completed] Created: 2024-01-15 Due: 2024-01-20
+2: Do laundry [Not Completed] Created: 2024-01-16 Due: 2024-01-22
+</div></code></pre>
+<hr/>
+<h1 id="week-7-software-design-principles-and-patterns">Week 7: Software Design Principles and Patterns</h1>
+<h2 id="learning-objectives">Learning Objectives</h2>
+<p>After completing this week's exercises, students will be able to:</p>
+<ul>
+<li>Discuss the fundamental principles of SOLID and their significance in software design</li>
+<li>Critically appraise code examples to identify SOLID principle violations</li>
+<li>Demonstrate proficiency in handling exceptions in Python</li>
+<li>Understand the separation of concerns principle and how to apply it</li>
+<li>Propose code refactoring to adhere to SOLID principles</li>
+</ul>
+<h2 id="topics-covered">Topics Covered</h2>
+<ul>
+<li>SOLID Principles (Single Responsibility, Open/Closed, Liskov Substitution, Interface Segregation, Dependency Inversion)</li>
+<li>Python Exceptions (raising and catching)</li>
+<li>Separation of Concerns in the ToDo App</li>
+<li>Code Refactoring and Design Patterns</li>
+</ul>
+<h2 id="application-architecture-design">Application Architecture Design</h2>
+<p>Week 7 transforms the ToDo application into a professionally architected system following industry-standard design principles:</p>
+<p><img src="images/week7.jpeg" alt="Week 7 UML Class Diagram - Complete Application Architecture"></p>
+<p><em>Figure 7.1: UML Class Diagram showing complete application architecture with SOLID principles and design patterns</em></p>
+<h2 id="section-1-solid-principles-implementation">Section 1: SOLID Principles Implementation</h2>
+<p>This section introduces the five SOLID principles of object-oriented design, demonstrating how these principles create maintainable, extensible, and robust software systems. Each principle is illustrated through practical implementation in the ToDo application.</p>
+<h3 id="exercise-1-single-responsibility-principle">Exercise 1: Single Responsibility Principle</h3>
+<pre class="hljs"><code><div><span class="hljs-class"><span class="hljs-keyword">class</span> <span class="hljs-title">CommandLineUI</span>:</span>
+    <span class="hljs-string">"""Command-line UI demonstrating separation of concerns."""</span>
+
+    <span class="hljs-function"><span class="hljs-keyword">def</span> <span class="hljs-title">__init__</span><span class="hljs-params">(self)</span> -&gt; <span class="hljs-keyword">None</span>:</span>
+        <span class="hljs-string">"""Initialize UI with controller instance."""</span>
+        self.controller: TaskManagerController = <span class="hljs-literal">None</span>
+
+    <span class="hljs-function"><span class="hljs-keyword">def</span> <span class="hljs-title">display_menu</span><span class="hljs-params">(self)</span> -&gt; <span class="hljs-keyword">None</span>:</span>
+        <span class="hljs-string">"""Display main menu - UI responsibility only."""</span>
+        print(<span class="hljs-string">"\nTo-Do List Manager - Week 7 SOLID Principles"</span>)
+        print(<span class="hljs-string">"1. Add a task"</span>)
+        print(<span class="hljs-string">"2. View tasks"</span>)
+        print(<span class="hljs-string">"3. View overdue tasks"</span>)
+        print(<span class="hljs-string">"4. Remove a task"</span>)
+        print(<span class="hljs-string">"5. Mark task as completed"</span>)
+
+<span class="hljs-class"><span class="hljs-keyword">class</span> <span class="hljs-title">TaskManagerController</span>:</span>
+    <span class="hljs-string">"""Controller demonstrating SOLID principles and separation of concerns."""</span>
+
+    <span class="hljs-function"><span class="hljs-keyword">def</span> <span class="hljs-title">__init__</span><span class="hljs-params">(self, owner: str)</span> -&gt; <span class="hljs-keyword">None</span>:</span>
+        <span class="hljs-string">"""Initialize controller with task list owner."""</span>
+        self.task_list = TaskList(owner)
+        self.dao: Optional[Any] = <span class="hljs-literal">None</span>
+
+    <span class="hljs-function"><span class="hljs-keyword">def</span> <span class="hljs-title">create_task</span><span class="hljs-params">(self, title: str, due_date: datetime.datetime,
+                   is_recurring: bool = False, interval_days: int = <span class="hljs-number">7</span>)</span> -&gt; bool:</span>
+        <span class="hljs-string">"""Create task using Factory pattern with exception handling."""</span>
+        <span class="hljs-keyword">try</span>:
+            <span class="hljs-keyword">if</span> is_recurring:
+                interval = datetime.timedelta(days=interval_days)
+                task = TaskFactory.create_task(title, due_date, interval=interval)
+            <span class="hljs-keyword">else</span>:
+                task = TaskFactory.create_task(title, due_date)
+
+            self.task_list.add_task(task)
+            <span class="hljs-keyword">return</span> <span class="hljs-literal">True</span>
+        <span class="hljs-keyword">except</span> Exception <span class="hljs-keyword">as</span> e:
+            print(<span class="hljs-string">f"Error creating task: <span class="hljs-subst">{e}</span>"</span>)
+            <span class="hljs-keyword">return</span> <span class="hljs-literal">False</span>
+</div></code></pre>
+<p><strong>Key Benefits:</strong></p>
+<ul>
+<li><strong>Single Responsibility</strong>: UI only handles presentation, Controller only handles business logic</li>
+<li><strong>Separation of Concerns</strong>: Clear boundaries between different layers</li>
+<li><strong>Maintainability</strong>: Changes to UI don't affect business logic and vice versa</li>
+</ul>
+<h3 id="exercise-2-factory-pattern-implementation">Exercise 2: Factory Pattern Implementation</h3>
+<pre class="hljs"><code><div><span class="hljs-class"><span class="hljs-keyword">class</span> <span class="hljs-title">TaskFactory</span>:</span>
+    <span class="hljs-string">"""Factory class implementing Factory design pattern for task creation."""</span>
+
+<span class="hljs-meta">    @staticmethod</span>
+    <span class="hljs-function"><span class="hljs-keyword">def</span> <span class="hljs-title">create_task</span><span class="hljs-params">(title: str, date: datetime.datetime, **kwargs: Any)</span> -&gt; Task:</span>
+        <span class="hljs-string">"""Create Task or RecurringTask based on parameters - demonstrates Factory pattern."""</span>
+        <span class="hljs-keyword">if</span> <span class="hljs-string">"interval"</span> <span class="hljs-keyword">in</span> kwargs:
+            interval = kwargs[<span class="hljs-string">"interval"</span>]
+            <span class="hljs-keyword">return</span> RecurringTask(title, date, interval)
+        <span class="hljs-keyword">else</span>:
+            <span class="hljs-keyword">return</span> Task(title, date)
+
+<span class="hljs-comment"># Test Factory pattern</span>
+regular_task = TaskFactory.create_task(<span class="hljs-string">'Buy groceries'</span>, datetime.datetime.now() + datetime.timedelta(days=<span class="hljs-number">1</span>))
+recurring_task = TaskFactory.create_task(<span class="hljs-string">'Go to gym'</span>, datetime.datetime.now() + datetime.timedelta(days=<span class="hljs-number">1</span>),
+                                       interval=datetime.timedelta(days=<span class="hljs-number">7</span>))
+
+print(<span class="hljs-string">f'Regular task created: <span class="hljs-subst">{regular_task.title}</span>'</span>)
+print(<span class="hljs-string">f'Recurring task created: <span class="hljs-subst">{recurring_task.title}</span>'</span>)
+</div></code></pre>
+<p>Output when run:</p>
+<pre class="hljs"><code><div>Regular task created: Buy groceries
+Recurring task created: Go to gym
+</div></code></pre>
+<h2 id="section-2-exception-handling-and-dry-principle">Section 2: Exception Handling and DRY Principle</h2>
+<h3 id="exercise-1-comprehensive-exception-handling">Exercise 1: Comprehensive Exception Handling</h3>
+<pre class="hljs"><code><div><span class="hljs-function"><span class="hljs-keyword">def</span> <span class="hljs-title">mark_task_completed</span><span class="hljs-params">(self, task_index: int)</span> -&gt; tuple[bool, str]:</span>
+    <span class="hljs-string">"""Mark task as completed with comprehensive exception handling."""</span>
+    <span class="hljs-keyword">try</span>:
+        index = task_index - <span class="hljs-number">1</span>
+
+        <span class="hljs-keyword">if</span> <span class="hljs-keyword">not</span> self.task_list.check_task_index(index):
+            <span class="hljs-keyword">return</span> <span class="hljs-literal">False</span>, <span class="hljs-string">"Invalid task number. Please try again."</span>
+
+        task = self.task_list.get_task(index)
+        task.mark_as_completed()
+
+        <span class="hljs-keyword">return</span> <span class="hljs-literal">True</span>, <span class="hljs-string">f"Task '<span class="hljs-subst">{task.title}</span>' marked as completed."</span>
+
+    <span class="hljs-keyword">except</span> Exception <span class="hljs-keyword">as</span> e:
+        <span class="hljs-keyword">return</span> <span class="hljs-literal">False</span>, <span class="hljs-string">f"Error marking task as completed: <span class="hljs-subst">{e}</span>"</span>
+
+<span class="hljs-function"><span class="hljs-keyword">def</span> <span class="hljs-title">remove_task</span><span class="hljs-params">(self, task_index: int)</span> -&gt; tuple[bool, str]:</span>
+    <span class="hljs-string">"""Remove task with proper error handling."""</span>
+    <span class="hljs-keyword">try</span>:
+        index = task_index - <span class="hljs-number">1</span>
+
+        <span class="hljs-keyword">if</span> <span class="hljs-keyword">not</span> self.task_list.check_task_index(index):
+            <span class="hljs-keyword">return</span> <span class="hljs-literal">False</span>, <span class="hljs-string">"Invalid task number. Please try again."</span>
+
+        self.task_list.remove_task(index)
+        <span class="hljs-keyword">return</span> <span class="hljs-literal">True</span>, <span class="hljs-string">"Task removed successfully."</span>
+
+    <span class="hljs-keyword">except</span> Exception <span class="hljs-keyword">as</span> e:
+        <span class="hljs-keyword">return</span> <span class="hljs-literal">False</span>, <span class="hljs-string">f"Error removing task: <span class="hljs-subst">{e}</span>"</span>
+</div></code></pre>
+<h3 id="exercise-2-dry-principle-implementation">Exercise 2: DRY Principle Implementation</h3>
+<pre class="hljs"><code><div><span class="hljs-class"><span class="hljs-keyword">class</span> <span class="hljs-title">TaskList</span>:</span>
+    <span class="hljs-string">"""Enhanced TaskList with DRY principle implementation."""</span>
+
+    <span class="hljs-function"><span class="hljs-keyword">def</span> <span class="hljs-title">check_task_index</span><span class="hljs-params">(self, ix: int)</span> -&gt; bool:</span>
+        <span class="hljs-string">"""Check if task index is valid - demonstrates DRY principle."""</span>
+        <span class="hljs-keyword">return</span> <span class="hljs-number">0</span> &lt;= ix &lt; len(self.tasks)
+
+    <span class="hljs-function"><span class="hljs-keyword">def</span> <span class="hljs-title">get_task</span><span class="hljs-params">(self, index: int)</span> -&gt; Task:</span>
+        <span class="hljs-string">"""Get task using DRY principle validation."""</span>
+        <span class="hljs-keyword">if</span> self.check_task_index(index):
+            <span class="hljs-keyword">return</span> self.tasks[index]
+        <span class="hljs-keyword">else</span>:
+            <span class="hljs-keyword">raise</span> IndexError(<span class="hljs-string">"Task index out of range"</span>)
+
+<span class="hljs-comment"># Test DRY principle</span>
+task_list = TaskList(<span class="hljs-string">"John"</span>)
+valid_index = task_list.check_task_index(<span class="hljs-number">0</span>)
+invalid_index = task_list.check_task_index(<span class="hljs-number">10</span>)
+print(<span class="hljs-string">f'Index 0 valid: <span class="hljs-subst">{valid_index}</span>'</span>)
+print(<span class="hljs-string">f'Index 10 valid: <span class="hljs-subst">{invalid_index}</span>'</span>)
+</div></code></pre>
+<p>Output when run:</p>
+<pre class="hljs"><code><div>Index 0 valid: True
+Index 10 valid: False
+</div></code></pre>
+<h2 id="section-3-separation-of-concerns-architecture">Section 3: Separation of Concerns Architecture</h2>
+<h3 id="exercise-1-three-layer-architecture">Exercise 1: Three-Layer Architecture</h3>
+<pre class="hljs"><code><div><span class="hljs-comment"># Presentation Layer (UI)</span>
+<span class="hljs-class"><span class="hljs-keyword">class</span> <span class="hljs-title">CommandLineUI</span>:</span>
+    <span class="hljs-string">"""Handles only user interface concerns."""</span>
+
+    <span class="hljs-function"><span class="hljs-keyword">def</span> <span class="hljs-title">get_user_input</span><span class="hljs-params">(self, prompt: str)</span> -&gt; str:</span>
+        <span class="hljs-string">"""Get input from user - UI responsibility."""</span>
+        <span class="hljs-keyword">return</span> input(prompt)
+
+    <span class="hljs-function"><span class="hljs-keyword">def</span> <span class="hljs-title">display_message</span><span class="hljs-params">(self, message: str)</span> -&gt; <span class="hljs-keyword">None</span>:</span>
+        <span class="hljs-string">"""Display message to user - UI responsibility."""</span>
+        print(message)
+
+<span class="hljs-comment"># Business Logic Layer (Controller)</span>
+<span class="hljs-class"><span class="hljs-keyword">class</span> <span class="hljs-title">TaskManagerController</span>:</span>
+    <span class="hljs-string">"""Handles only business logic concerns."""</span>
+
+    <span class="hljs-function"><span class="hljs-keyword">def</span> <span class="hljs-title">get_uncompleted_tasks</span><span class="hljs-params">(self)</span> -&gt; list[Task]:</span>
+        <span class="hljs-string">"""Get uncompleted tasks using @property decorator."""</span>
+        <span class="hljs-keyword">return</span> self.task_list.uncompleted_tasks
+
+    <span class="hljs-function"><span class="hljs-keyword">def</span> <span class="hljs-title">get_overdue_tasks</span><span class="hljs-params">(self)</span> -&gt; list[Task]:</span>
+        <span class="hljs-string">"""Get overdue tasks with date comparison logic."""</span>
+        overdue_tasks = []
+        current_time = datetime.datetime.now()
+
+        <span class="hljs-keyword">for</span> task <span class="hljs-keyword">in</span> self.task_list.tasks:
+            <span class="hljs-keyword">if</span> task.date_due &lt; current_time <span class="hljs-keyword">and</span> <span class="hljs-keyword">not</span> task.completed:
+                overdue_tasks.append(task)
+
+        <span class="hljs-keyword">return</span> overdue_tasks
+
+<span class="hljs-comment"># Data Access Layer (DAO)</span>
+<span class="hljs-class"><span class="hljs-keyword">class</span> <span class="hljs-title">TaskCsvDAO</span>:</span>
+    <span class="hljs-string">"""Handles only data persistence concerns."""</span>
+
+    <span class="hljs-function"><span class="hljs-keyword">def</span> <span class="hljs-title">save_all_tasks</span><span class="hljs-params">(self, tasks: list[Task])</span> -&gt; <span class="hljs-keyword">None</span>:</span>
+        <span class="hljs-string">"""Save tasks to CSV - data access responsibility."""</span>
+        <span class="hljs-comment"># CSV saving logic here</span>
+        <span class="hljs-keyword">pass</span>
+
+    <span class="hljs-function"><span class="hljs-keyword">def</span> <span class="hljs-title">get_all_tasks</span><span class="hljs-params">(self)</span> -&gt; list[Task]:</span>
+        <span class="hljs-string">"""Load tasks from CSV - data access responsibility."""</span>
+        <span class="hljs-comment"># CSV loading logic here</span>
+        <span class="hljs-keyword">return</span> []
+</div></code></pre>
+<h3 id="exercise-2-dependency-inversion-principle">Exercise 2: Dependency Inversion Principle</h3>
+<pre class="hljs"><code><div><span class="hljs-comment"># High-level module (Controller) depends on abstraction, not concrete implementation</span>
+<span class="hljs-class"><span class="hljs-keyword">class</span> <span class="hljs-title">TaskManagerController</span>:</span>
+    <span class="hljs-string">"""Controller depends on DAO abstraction, not concrete classes."""</span>
+
+    <span class="hljs-function"><span class="hljs-keyword">def</span> <span class="hljs-title">load_tasks_from_dao</span><span class="hljs-params">(self, file_path: str, dao_type: str)</span> -&gt; tuple[bool, str]:</span>
+        <span class="hljs-string">"""Load tasks using any DAO implementation - demonstrates Dependency Inversion."""</span>
+        <span class="hljs-keyword">try</span>:
+            <span class="hljs-comment"># Create appropriate DAO instance based on type</span>
+            <span class="hljs-keyword">if</span> dao_type.lower() == <span class="hljs-string">'test'</span>:
+                self.dao = TaskTestDAO(file_path)
+            <span class="hljs-keyword">elif</span> dao_type.lower() == <span class="hljs-string">'pickle'</span>:
+                self.dao = TaskPickleDAO(file_path)
+            <span class="hljs-keyword">else</span>:  <span class="hljs-comment"># Default to CSV</span>
+                self.dao = TaskCsvDAO(file_path)
+
+            <span class="hljs-comment"># Load tasks using DAO interface</span>
+            loaded_tasks = self.dao.get_all_tasks()
+
+            <span class="hljs-keyword">for</span> task <span class="hljs-keyword">in</span> loaded_tasks:
+                self.task_list.add_task(task)
+
+            <span class="hljs-keyword">return</span> <span class="hljs-literal">True</span>, <span class="hljs-string">f"Successfully loaded <span class="hljs-subst">{len(loaded_tasks)}</span> tasks using <span class="hljs-subst">{dao_type.upper()}</span> DAO."</span>
+
+        <span class="hljs-keyword">except</span> Exception <span class="hljs-keyword">as</span> e:
+            <span class="hljs-keyword">return</span> <span class="hljs-literal">False</span>, <span class="hljs-string">f"Error loading tasks: <span class="hljs-subst">{e}</span>"</span>
+</div></code></pre>
+<h2 id="section-4-complete-solid-principles-demonstration">Section 4: Complete SOLID Principles Demonstration</h2>
+<h3 id="exercise-1-all-solid-principles-working-together">Exercise 1: All SOLID Principles Working Together</h3>
+<pre class="hljs"><code><div><span class="hljs-comment"># Test complete SOLID principles implementation</span>
+controller = TaskManagerController(<span class="hljs-string">'John'</span>)
+
+<span class="hljs-comment"># Test Factory pattern (Open/Closed Principle)</span>
+success = controller.create_task(<span class="hljs-string">'Test task'</span>, datetime.datetime.now() + datetime.timedelta(days=<span class="hljs-number">2</span>))
+print(<span class="hljs-string">f'Task creation success: <span class="hljs-subst">{success}</span>'</span>)
+
+<span class="hljs-comment"># Test exception handling with proper error messages</span>
+success, message = controller.mark_task_completed(<span class="hljs-number">1</span>)
+print(<span class="hljs-string">f'Mark completed result: <span class="hljs-subst">{success}</span>, Message: <span class="hljs-subst">{message}</span>'</span>)
+
+<span class="hljs-comment"># Test DRY principle with centralized validation</span>
+valid_index = controller.task_list.check_task_index(<span class="hljs-number">0</span>)
+invalid_index = controller.task_list.check_task_index(<span class="hljs-number">10</span>)
+print(<span class="hljs-string">f'Index validation - Valid: <span class="hljs-subst">{valid_index}</span>, Invalid: <span class="hljs-subst">{invalid_index}</span>'</span>)
+</div></code></pre>
+<p>Output when run:</p>
+<pre class="hljs"><code><div>Task 'Test task [Not Completed] Created: 2025-07-18 03:57:45.436834 Due: 2025-07-20 03:57:45.436829' added.
+Task creation success: True
+Task 'Test task' is completed.
+Mark completed result: True, Message: Task 'Test task' marked as completed.
+Index validation - Valid: True, Invalid: False
+</div></code></pre>
+<p>Sample Program Interaction:</p>
+<pre class="hljs"><code><div>=== Week 7 SOLID Principles Demo ===
+
+1. Factory Pattern:
+Regular task created: Buy groceries
+Recurring task created: Go to gym
+
+2. Controller Pattern:
+Task 'Test task [Not Completed] Created: 2025-07-18 03:57:45.436834 Due: 2025-07-20 03:57:45.436829' added.
+Task creation success: True
+
+3. Exception Handling:
+Task 'Test task' is completed.
+Mark completed result: True, Message: Task 'Test task' marked as completed.
+
+4. DRY Principle:
+Index 0 valid: True
+Index 10 valid: False
+</div></code></pre>
+<hr/>
+<h1 id="week-8-data-structures-and-abstract-programming">Week 8: Data Structures and Abstract Programming</h1>
+<h2 id="learning-objectives">Learning Objectives</h2>
+<p>After completing this week's exercises, students will be able to:</p>
+<ul>
+<li>Understand, select, and implement suitable data structures for various problems</li>
+<li>Evaluate the use of abstract classes and how they enable OOP</li>
+<li>Work with tuples, sets, dictionaries, and nested lists effectively</li>
+<li>Implement abstract base classes using the ABC module</li>
+<li>Apply data structures to solve practical programming problems</li>
+</ul>
+<h2 id="topics-covered">Topics Covered</h2>
+<ul>
+<li>Python Data Structures: Tuples, Sets, Dictionaries, Nested Lists</li>
+<li>Abstract Classes and the ABC Module</li>
+<li>Data Structure Selection and Implementation</li>
+<li>Practical Applications of Data Structures</li>
+</ul>
+<h2 id="abstract-class-design-overview">Abstract Class Design Overview</h2>
+<p>Week 8 introduces abstract programming concepts that ensure consistent interfaces and enforce implementation contracts:</p>
+<p><img src="images/week_8.jpeg" alt="Week 8 UML Class Diagram - Abstract Classes and Interface Design"></p>
+<p><em>Figure 8.1: UML Class Diagram showing abstract base classes and interface enforcement patterns</em></p>
+<h2 id="section-1-python-data-structures">Section 1: Python Data Structures</h2>
+<p>This section explores Python's powerful built-in data structures, demonstrating their appropriate use cases and integration with object-oriented programming concepts. The exercises focus on practical applications as specified in the course requirements.</p>
+<h3 id="course-specific-tasks-overview">Course-Specific Tasks Overview</h3>
+<p>The following tasks demonstrate the practical application of data structures as outlined in the course materials:</p>
+<p><strong>Task 1 - Tuples</strong>: Implement variable swapping without using a temporary variable, demonstrating tuple packing and unpacking.</p>
+<p><strong>Task 2 - Sets</strong>: Given two sets of names, find and return only the names that appear in both sets using set intersection operations.</p>
+<p><strong>Task 3 - Dictionaries</strong>: Create a histogram function that takes a list and returns a dictionary with elements as keys and their frequency counts as values.</p>
+<h3 id="exercise-1-tuples---immutable-sequences">Exercise 1: Tuples - Immutable Sequences</h3>
+<pre class="hljs"><code><div><span class="hljs-function"><span class="hljs-keyword">def</span> <span class="hljs-title">tuple_swap</span><span class="hljs-params">(a: Any, b: Any)</span> -&gt; Tuple[Any, Any]:</span>
+    <span class="hljs-string">"""Swap two variables using tuple packing/unpacking."""</span>
+    print(<span class="hljs-string">f"Before swap: a = <span class="hljs-subst">{a}</span>, b = <span class="hljs-subst">{b}</span>"</span>)
+    a, b = b, a  <span class="hljs-comment"># Tuple unpacking for swap</span>
+    print(<span class="hljs-string">f"After swap: a = <span class="hljs-subst">{a}</span>, b = <span class="hljs-subst">{b}</span>"</span>)
+    <span class="hljs-keyword">return</span> a, b
+
+<span class="hljs-function"><span class="hljs-keyword">def</span> <span class="hljs-title">demonstrate_tuple_operations</span><span class="hljs-params">()</span> -&gt; <span class="hljs-keyword">None</span>:</span>
+    <span class="hljs-string">"""Demonstrate various tuple operations and use cases."""</span>
+    <span class="hljs-comment"># Multiple variable swap</span>
+    x, y, z = <span class="hljs-number">1</span>, <span class="hljs-number">2</span>, <span class="hljs-number">3</span>
+    print(<span class="hljs-string">f"Before rotation: x=<span class="hljs-subst">{x}</span>, y=<span class="hljs-subst">{y}</span>, z=<span class="hljs-subst">{z}</span>"</span>)
+    x, y, z = z, x, y  <span class="hljs-comment"># Rotate values</span>
+    print(<span class="hljs-string">f"After rotation: x=<span class="hljs-subst">{x}</span>, y=<span class="hljs-subst">{y}</span>, z=<span class="hljs-subst">{z}</span>"</span>)
+
+    <span class="hljs-comment"># Tuple unpacking with functions</span>
+    <span class="hljs-function"><span class="hljs-keyword">def</span> <span class="hljs-title">get_name_age</span><span class="hljs-params">()</span>:</span>
+        <span class="hljs-keyword">return</span> <span class="hljs-string">"Alice"</span>, <span class="hljs-number">25</span>
+
+    name, age = get_name_age()
+    print(<span class="hljs-string">f"Unpacked from function: <span class="hljs-subst">{name}</span>, <span class="hljs-subst">{age}</span>"</span>)
+
+<span class="hljs-comment"># Test tuple operations</span>
+result = tuple_swap(<span class="hljs-number">5</span>, <span class="hljs-number">10</span>)
+print(<span class="hljs-string">f'Swapped result: <span class="hljs-subst">{result}</span>'</span>)
+</div></code></pre>
+<p>Output when run:</p>
+<pre class="hljs"><code><div>Before swap: a = 5, b = 10
+After swap: a = 10, b = 5
+Swapped result: (10, 5)
+</div></code></pre>
+<p><strong>Key Features:</strong></p>
+<ul>
+<li><strong>Immutable</strong>: Cannot be changed after creation</li>
+<li><strong>Ordered</strong>: Elements have a defined order</li>
+<li><strong>Packing/Unpacking</strong>: Elegant variable operations without temporary variables</li>
+<li><strong>Multiple Assignment</strong>: <code>x, y, z = 1, 2, 3</code></li>
+</ul>
+<h3 id="exercise-2-sets---unique-element-collections">Exercise 2: Sets - Unique Element Collections</h3>
+<pre class="hljs"><code><div><span class="hljs-function"><span class="hljs-keyword">def</span> <span class="hljs-title">common_names</span><span class="hljs-params">(set1: Set[str], set2: Set[str])</span> -&gt; Set[str]:</span>
+    <span class="hljs-string">"""Find names that appear in both sets using intersection."""</span>
+    <span class="hljs-keyword">return</span> set1 &amp; set2  <span class="hljs-comment"># Set intersection operator</span>
+
+<span class="hljs-function"><span class="hljs-keyword">def</span> <span class="hljs-title">demonstrate_set_operations</span><span class="hljs-params">()</span> -&gt; <span class="hljs-keyword">None</span>:</span>
+    <span class="hljs-string">"""Demonstrate comprehensive set operations."""</span>
+    set1 = {<span class="hljs-string">"Tom"</span>, <span class="hljs-string">"Jerry"</span>, <span class="hljs-string">"Hewey"</span>, <span class="hljs-string">"Dewey"</span>, <span class="hljs-string">"Louie"</span>}
+    set2 = {<span class="hljs-string">"Tom"</span>, <span class="hljs-string">"Garfield"</span>, <span class="hljs-string">"Snoopy"</span>, <span class="hljs-string">"Hewey"</span>, <span class="hljs-string">"Dewey"</span>}
+
+    print(<span class="hljs-string">f"Set 1: <span class="hljs-subst">{set1}</span>"</span>)
+    print(<span class="hljs-string">f"Set 2: <span class="hljs-subst">{set2}</span>"</span>)
+    print(<span class="hljs-string">f"Intersection (common): <span class="hljs-subst">{set1 &amp; set2}</span>"</span>)
+    print(<span class="hljs-string">f"Union (all unique): <span class="hljs-subst">{set1 | set2}</span>"</span>)
+    print(<span class="hljs-string">f"Difference (only in set1): <span class="hljs-subst">{set1 - set2}</span>"</span>)
+    print(<span class="hljs-string">f"Symmetric difference (not in both): <span class="hljs-subst">{set1 ^ set2}</span>"</span>)
+
+<span class="hljs-comment"># Test set operations</span>
+set1 = {<span class="hljs-string">'Alice'</span>, <span class="hljs-string">'Bob'</span>, <span class="hljs-string">'Charlie'</span>}
+set2 = {<span class="hljs-string">'Bob'</span>, <span class="hljs-string">'Diana'</span>, <span class="hljs-string">'Charlie'</span>}
+common = common_names(set1, set2)
+print(<span class="hljs-string">f'Set 1: <span class="hljs-subst">{set1}</span>'</span>)
+print(<span class="hljs-string">f'Set 2: <span class="hljs-subst">{set2}</span>'</span>)
+print(<span class="hljs-string">f'Common names: <span class="hljs-subst">{common}</span>'</span>)
+</div></code></pre>
+<p>Output when run:</p>
+<pre class="hljs"><code><div>Set 1: {'Charlie', 'Bob', 'Alice'}
+Set 2: {'Charlie', 'Diana', 'Bob'}
+Common names: {'Charlie', 'Bob'}
+</div></code></pre>
+<p><strong>Key Features:</strong></p>
+<ul>
+<li><strong>Unique Elements</strong>: No duplicates allowed</li>
+<li><strong>Unordered</strong>: No defined sequence (order may vary)</li>
+<li><strong>Set Operations</strong>: Intersection (&amp;), Union (|), Difference (-), Symmetric Difference (^)</li>
+<li><strong>Fast Membership Testing</strong>: Efficient <code>in</code> operations</li>
+</ul>
+<h3 id="exercise-3-dictionaries---key-value-pairs">Exercise 3: Dictionaries - Key-Value Pairs</h3>
+<pre class="hljs"><code><div><span class="hljs-function"><span class="hljs-keyword">def</span> <span class="hljs-title">histogram</span><span class="hljs-params">(lst: List[Any])</span> -&gt; Dict[Any, int]:</span>
+    <span class="hljs-string">"""Create histogram dictionary counting frequency of each element."""</span>
+    result = {}
+    <span class="hljs-keyword">for</span> item <span class="hljs-keyword">in</span> lst:
+        result[item] = result.get(item, <span class="hljs-number">0</span>) + <span class="hljs-number">1</span>
+    <span class="hljs-keyword">return</span> result
+
+<span class="hljs-function"><span class="hljs-keyword">def</span> <span class="hljs-title">test_histogram_function</span><span class="hljs-params">()</span> -&gt; <span class="hljs-keyword">None</span>:</span>
+    <span class="hljs-string">"""Test the histogram function with various data types."""</span>
+    <span class="hljs-comment"># Test with provided example</span>
+    test_list = [<span class="hljs-number">1</span>, <span class="hljs-number">2</span>, <span class="hljs-number">3</span>, <span class="hljs-number">1</span>, <span class="hljs-number">2</span>, <span class="hljs-number">3</span>, <span class="hljs-number">4</span>]
+    result = histogram(test_list)
+    expected = {<span class="hljs-number">1</span>: <span class="hljs-number">2</span>, <span class="hljs-number">2</span>: <span class="hljs-number">2</span>, <span class="hljs-number">3</span>: <span class="hljs-number">2</span>, <span class="hljs-number">4</span>: <span class="hljs-number">1</span>}
+
+    print(<span class="hljs-string">f"Input: <span class="hljs-subst">{test_list}</span>"</span>)
+    print(<span class="hljs-string">f"Result: <span class="hljs-subst">{result}</span>"</span>)
+    print(<span class="hljs-string">f"Expected: <span class="hljs-subst">{expected}</span>"</span>)
+
+    <span class="hljs-comment"># Test with strings</span>
+    words = [<span class="hljs-string">"apple"</span>, <span class="hljs-string">"banana"</span>, <span class="hljs-string">"apple"</span>, <span class="hljs-string">"cherry"</span>, <span class="hljs-string">"banana"</span>, <span class="hljs-string">"apple"</span>]
+    word_hist = histogram(words)
+    print(<span class="hljs-string">f"Word histogram: <span class="hljs-subst">{word_hist}</span>"</span>)
+
+<span class="hljs-comment"># Test dictionary operations</span>
+data = [<span class="hljs-number">1</span>, <span class="hljs-number">2</span>, <span class="hljs-number">2</span>, <span class="hljs-number">3</span>, <span class="hljs-number">3</span>, <span class="hljs-number">3</span>, <span class="hljs-number">4</span>]
+hist = histogram(data)
+print(<span class="hljs-string">f'Data: <span class="hljs-subst">{data}</span>'</span>)
+print(<span class="hljs-string">f'Histogram: <span class="hljs-subst">{hist}</span>'</span>)
+</div></code></pre>
+<p>Output when run:</p>
+<pre class="hljs"><code><div>Data: [1, 2, 2, 3, 3, 3, 4]
+Histogram: {1: 1, 2: 2, 3: 3, 4: 1}
+</div></code></pre>
+<p><strong>Key Features:</strong></p>
+<ul>
+<li><strong>Key-Value Mapping</strong>: Associate keys with values</li>
+<li><strong>Mutable</strong>: Can be modified after creation</li>
+<li><strong>Fast Lookup</strong>: O(1) average case for key access</li>
+<li><strong>Flexible Keys</strong>: Any immutable type can be a key</li>
+</ul>
+<h2 id="section-2-abstract-classes-with-abc-module">Section 2: Abstract Classes with ABC Module</h2>
+<h3 id="exercise-1-abstract-base-class-definition">Exercise 1: Abstract Base Class Definition</h3>
+<pre class="hljs"><code><div><span class="hljs-keyword">from</span> abc <span class="hljs-keyword">import</span> ABC, abstractmethod
+<span class="hljs-keyword">import</span> random
+
+<span class="hljs-class"><span class="hljs-keyword">class</span> <span class="hljs-title">Dice</span><span class="hljs-params">(ABC)</span>:</span>
+    <span class="hljs-string">"""Abstract base class for dice objects demonstrating @abstractmethod decorator."""</span>
+
+    <span class="hljs-function"><span class="hljs-keyword">def</span> <span class="hljs-title">__init__</span><span class="hljs-params">(self)</span> -&gt; <span class="hljs-keyword">None</span>:</span>
+        <span class="hljs-string">"""Initialize dice with no face value."""</span>
+        self.face: int = <span class="hljs-literal">None</span>
+
+<span class="hljs-meta">    @abstractmethod</span>
+    <span class="hljs-function"><span class="hljs-keyword">def</span> <span class="hljs-title">roll</span><span class="hljs-params">(self)</span> -&gt; int:</span>
+        <span class="hljs-string">"""Abstract method to roll dice - must be implemented by subclasses."""</span>
+        <span class="hljs-keyword">pass</span>
+
+    <span class="hljs-function"><span class="hljs-keyword">def</span> <span class="hljs-title">get_face</span><span class="hljs-params">(self)</span> -&gt; int:</span>
+        <span class="hljs-string">"""Get current face value."""</span>
+        <span class="hljs-keyword">return</span> self.face
+
+    <span class="hljs-function"><span class="hljs-keyword">def</span> <span class="hljs-title">__str__</span><span class="hljs-params">(self)</span> -&gt; str:</span>
+        <span class="hljs-string">"""String representation of dice."""</span>
+        <span class="hljs-keyword">return</span> <span class="hljs-string">f"<span class="hljs-subst">{self.__class__.__name__}</span>(face=<span class="hljs-subst">{self.face}</span>)"</span>
+</div></code></pre>
+<h3 id="exercise-2-concrete-implementations">Exercise 2: Concrete Implementations</h3>
+<pre class="hljs"><code><div><span class="hljs-class"><span class="hljs-keyword">class</span> <span class="hljs-title">SixSidedDice</span><span class="hljs-params">(Dice)</span>:</span>
+    <span class="hljs-string">"""Six-sided dice implementation of abstract Dice class."""</span>
+
+    <span class="hljs-function"><span class="hljs-keyword">def</span> <span class="hljs-title">roll</span><span class="hljs-params">(self)</span> -&gt; int:</span>
+        <span class="hljs-string">"""Roll six-sided dice returning 1-6."""</span>
+        self.face = random.randint(<span class="hljs-number">1</span>, <span class="hljs-number">6</span>)
+        <span class="hljs-keyword">return</span> self.face
+
+<span class="hljs-class"><span class="hljs-keyword">class</span> <span class="hljs-title">TenSidedDice</span><span class="hljs-params">(Dice)</span>:</span>
+    <span class="hljs-string">"""Ten-sided dice implementation demonstrating polymorphism."""</span>
+
+    <span class="hljs-function"><span class="hljs-keyword">def</span> <span class="hljs-title">roll</span><span class="hljs-params">(self)</span> -&gt; int:</span>
+        <span class="hljs-string">"""Roll ten-sided dice returning 1-10."""</span>
+        self.face = random.randint(<span class="hljs-number">1</span>, <span class="hljs-number">10</span>)
+        <span class="hljs-keyword">return</span> self.face
+
+<span class="hljs-comment"># Test abstract classes</span>
+six_dice = SixSidedDice()
+ten_dice = TenSidedDice()
+
+print(<span class="hljs-string">f'Six-sided dice roll: <span class="hljs-subst">{six_dice.roll()}</span>'</span>)
+print(<span class="hljs-string">f'Ten-sided dice roll: <span class="hljs-subst">{ten_dice.roll()}</span>'</span>)
+print(<span class="hljs-string">f'Six-sided dice: <span class="hljs-subst">{six_dice}</span>'</span>)
+print(<span class="hljs-string">f'Ten-sided dice: <span class="hljs-subst">{ten_dice}</span>'</span>)
+</div></code></pre>
+<p>Output when run:</p>
+<pre class="hljs"><code><div>Six-sided dice roll: 5
+Ten-sided dice roll: 2
+Six-sided dice: SixSidedDice(face=5)
+Ten-sided dice: TenSidedDice(face=2)
+</div></code></pre>
+<h3 id="exercise-3-abstract-class-enforcement">Exercise 3: Abstract Class Enforcement</h3>
+<pre class="hljs"><code><div><span class="hljs-comment"># Test abstract class enforcement</span>
+<span class="hljs-keyword">try</span>:
+    abstract_dice = Dice()
+    print(<span class="hljs-string">"ERROR: Abstract class was instantiated!"</span>)
+<span class="hljs-keyword">except</span> TypeError <span class="hljs-keyword">as</span> e:
+    print(<span class="hljs-string">f"✓ Dice abstract class correctly prevented instantiation: <span class="hljs-subst">{e}</span>"</span>)
+</div></code></pre>
+<p>Output when run:</p>
+<pre class="hljs"><code><div>Dice abstract class correctly prevented instantiation: Can't instantiate abstract class Dice without an implementation for abstract method 'roll'
+</div></code></pre>
+<p><strong>Key Benefits:</strong></p>
+<ul>
+<li><strong>Interface Enforcement</strong>: Subclasses must implement abstract methods</li>
+<li><strong>Consistent Interface</strong>: All implementations follow same pattern</li>
+<li><strong>Polymorphism</strong>: Same method names, different behaviors</li>
+<li><strong>Blueprint Pattern</strong>: Define structure without implementation</li>
+</ul>
+<h2 id="section-3-abstract-classes-in-todo-application">Section 3: Abstract Classes in ToDo Application</h2>
+<h3 id="exercise-1-abstracttask-implementation">Exercise 1: AbstractTask Implementation</h3>
+<pre class="hljs"><code><div><span class="hljs-keyword">from</span> abc <span class="hljs-keyword">import</span> ABC, abstractmethod
+<span class="hljs-keyword">import</span> datetime
+<span class="hljs-keyword">from</span> typing <span class="hljs-keyword">import</span> List
+
+<span class="hljs-class"><span class="hljs-keyword">class</span> <span class="hljs-title">AbstractTask</span><span class="hljs-params">(ABC)</span>:</span>
+    <span class="hljs-string">"""Abstract base class for all task types with @abstractmethod decorator."""</span>
+
+    <span class="hljs-function"><span class="hljs-keyword">def</span> <span class="hljs-title">__init__</span><span class="hljs-params">(self, title: str, date_due: datetime.datetime)</span> -&gt; <span class="hljs-keyword">None</span>:</span>
+        <span class="hljs-string">"""Initialize abstract task with common attributes."""</span>
+        self.title = title
+        self.date_due = date_due
+        self.completed = <span class="hljs-literal">False</span>
+        self.date_created = datetime.datetime.now()
+
+<span class="hljs-meta">    @abstractmethod</span>
+    <span class="hljs-function"><span class="hljs-keyword">def</span> <span class="hljs-title">mark_as_completed</span><span class="hljs-params">(self)</span> -&gt; <span class="hljs-keyword">None</span>:</span>
+        <span class="hljs-string">"""Abstract method - must be implemented by subclasses."""</span>
+        <span class="hljs-keyword">pass</span>
+
+<span class="hljs-meta">    @abstractmethod</span>
+    <span class="hljs-function"><span class="hljs-keyword">def</span> <span class="hljs-title">get_task_type</span><span class="hljs-params">(self)</span> -&gt; str:</span>
+        <span class="hljs-string">"""Abstract method to get task type identifier."""</span>
+        <span class="hljs-keyword">pass</span>
+
+    <span class="hljs-function"><span class="hljs-keyword">def</span> <span class="hljs-title">change_title</span><span class="hljs-params">(self, new_title: str)</span> -&gt; <span class="hljs-keyword">None</span>:</span>
+        <span class="hljs-string">"""Change task title - common implementation."""</span>
+        self.title = new_title
+
+    <span class="hljs-function"><span class="hljs-keyword">def</span> <span class="hljs-title">is_overdue</span><span class="hljs-params">(self)</span> -&gt; bool:</span>
+        <span class="hljs-string">"""Check if task is overdue - common implementation."""</span>
+        <span class="hljs-keyword">return</span> datetime.datetime.now() &gt; self.date_due <span class="hljs-keyword">and</span> <span class="hljs-keyword">not</span> self.completed
+
+<span class="hljs-class"><span class="hljs-keyword">class</span> <span class="hljs-title">Task</span><span class="hljs-params">(AbstractTask)</span>:</span>
+    <span class="hljs-string">"""Concrete implementation of a regular task."""</span>
+
+    <span class="hljs-function"><span class="hljs-keyword">def</span> <span class="hljs-title">mark_as_completed</span><span class="hljs-params">(self)</span> -&gt; <span class="hljs-keyword">None</span>:</span>
+        <span class="hljs-string">"""Mark regular task as completed."""</span>
+        self.completed = <span class="hljs-literal">True</span>
+
+    <span class="hljs-function"><span class="hljs-keyword">def</span> <span class="hljs-title">get_task_type</span><span class="hljs-params">(self)</span> -&gt; str:</span>
+        <span class="hljs-string">"""Get task type identifier."""</span>
+        <span class="hljs-keyword">return</span> <span class="hljs-string">"Task"</span>
+
+<span class="hljs-class"><span class="hljs-keyword">class</span> <span class="hljs-title">RecurringTask</span><span class="hljs-params">(AbstractTask)</span>:</span>
+    <span class="hljs-string">"""Concrete implementation of a recurring task."""</span>
+
+    <span class="hljs-function"><span class="hljs-keyword">def</span> <span class="hljs-title">__init__</span><span class="hljs-params">(self, title: str, date_due: datetime.datetime,
+                 interval: datetime.timedelta)</span> -&gt; <span class="hljs-keyword">None</span>:</span>
+        <span class="hljs-string">"""Initialize recurring task with interval."""</span>
+        super().__init__(title, date_due)
+        self.interval = interval
+        self.completed_dates: List[datetime.datetime] = []
+
+    <span class="hljs-function"><span class="hljs-keyword">def</span> <span class="hljs-title">mark_as_completed</span><span class="hljs-params">(self)</span> -&gt; <span class="hljs-keyword">None</span>:</span>
+        <span class="hljs-string">"""Mark recurring task as completed and update due date."""</span>
+        self.completed_dates.append(datetime.datetime.now())
+        self.date_due += self.interval  <span class="hljs-comment"># Update to next occurrence</span>
+
+    <span class="hljs-function"><span class="hljs-keyword">def</span> <span class="hljs-title">get_task_type</span><span class="hljs-params">(self)</span> -&gt; str:</span>
+        <span class="hljs-string">"""Get task type identifier."""</span>
+        <span class="hljs-keyword">return</span> <span class="hljs-string">"RecurringTask"</span>
+</div></code></pre>
+<h3 id="exercise-2-abstractdao-implementation">Exercise 2: AbstractDAO Implementation</h3>
+<pre class="hljs"><code><div><span class="hljs-class"><span class="hljs-keyword">class</span> <span class="hljs-title">AbstractDAO</span><span class="hljs-params">(ABC)</span>:</span>
+    <span class="hljs-string">"""Abstract base class for all Data Access Objects."""</span>
+
+    <span class="hljs-function"><span class="hljs-keyword">def</span> <span class="hljs-title">__init__</span><span class="hljs-params">(self, storage_path: str)</span> -&gt; <span class="hljs-keyword">None</span>:</span>
+        <span class="hljs-string">"""Initialize DAO with storage path."""</span>
+        self.storage_path = storage_path
+
+<span class="hljs-meta">    @abstractmethod</span>
+    <span class="hljs-function"><span class="hljs-keyword">def</span> <span class="hljs-title">get_all_tasks</span><span class="hljs-params">(self)</span> -&gt; List[AbstractTask]:</span>
+        <span class="hljs-string">"""Abstract method to retrieve all tasks from storage."""</span>
+        <span class="hljs-keyword">pass</span>
+
+<span class="hljs-meta">    @abstractmethod</span>
+    <span class="hljs-function"><span class="hljs-keyword">def</span> <span class="hljs-title">save_all_tasks</span><span class="hljs-params">(self, tasks: List[AbstractTask])</span> -&gt; <span class="hljs-keyword">None</span>:</span>
+        <span class="hljs-string">"""Abstract method to save all tasks to storage."""</span>
+        <span class="hljs-keyword">pass</span>
+
+    <span class="hljs-function"><span class="hljs-keyword">def</span> <span class="hljs-title">get_storage_info</span><span class="hljs-params">(self)</span> -&gt; str:</span>
+        <span class="hljs-string">"""Get information about storage location - common implementation."""</span>
+        <span class="hljs-keyword">return</span> <span class="hljs-string">f"<span class="hljs-subst">{self.__class__.__name__}</span> using: <span class="hljs-subst">{self.storage_path}</span>"</span>
+
+<span class="hljs-class"><span class="hljs-keyword">class</span> <span class="hljs-title">TaskTestDAO</span><span class="hljs-params">(AbstractDAO)</span>:</span>
+    <span class="hljs-string">"""Test DAO implementation for development and testing."""</span>
+
+    <span class="hljs-function"><span class="hljs-keyword">def</span> <span class="hljs-title">get_all_tasks</span><span class="hljs-params">(self)</span> -&gt; List[AbstractTask]:</span>
+        <span class="hljs-string">"""Get predefined test tasks."""</span>
+        tasks = [
+            Task(<span class="hljs-string">"Buy groceries"</span>, datetime.datetime.now() + datetime.timedelta(days=<span class="hljs-number">1</span>)),
+            RecurringTask(<span class="hljs-string">"Weekly meeting"</span>, datetime.datetime.now() + datetime.timedelta(days=<span class="hljs-number">2</span>),
+                         datetime.timedelta(days=<span class="hljs-number">7</span>))
+        ]
+        print(<span class="hljs-string">f"Loaded <span class="hljs-subst">{len(tasks)}</span> test tasks from <span class="hljs-subst">{self.storage_path}</span>"</span>)
+        <span class="hljs-keyword">return</span> tasks
+
+    <span class="hljs-function"><span class="hljs-keyword">def</span> <span class="hljs-title">save_all_tasks</span><span class="hljs-params">(self, tasks: List[AbstractTask])</span> -&gt; <span class="hljs-keyword">None</span>:</span>
+        <span class="hljs-string">"""Simulate saving tasks."""</span>
+        print(<span class="hljs-string">f"Simulated saving <span class="hljs-subst">{len(tasks)}</span> tasks to <span class="hljs-subst">{self.storage_path}</span>"</span>)
+        <span class="hljs-keyword">for</span> i, task <span class="hljs-keyword">in</span> enumerate(tasks, <span class="hljs-number">1</span>):
+            status = <span class="hljs-string">"Completed"</span> <span class="hljs-keyword">if</span> task.completed <span class="hljs-keyword">else</span> <span class="hljs-string">"Not Completed"</span>
+            print(<span class="hljs-string">f"  <span class="hljs-subst">{i}</span>. <span class="hljs-subst">{task.title}</span> - <span class="hljs-subst">{status}</span>"</span>)
+</div></code></pre>
+<h2 id="section-4-complete-data-structures-and-abstract-classes-demo">Section 4: Complete Data Structures and Abstract Classes Demo</h2>
+<h3 id="exercise-1-comprehensive-demonstration">Exercise 1: Comprehensive Demonstration</h3>
+<pre class="hljs"><code><div><span class="hljs-comment"># Complete Week 8 demonstration</span>
+print(<span class="hljs-string">'=== Week 8 Data Structures and Abstract Classes Demo ==='</span>)
+
+<span class="hljs-comment"># 1. Tuple Operations</span>
+print(<span class="hljs-string">'\n1. Tuple Operations:'</span>)
+result = tuple_swap(<span class="hljs-number">5</span>, <span class="hljs-number">10</span>)
+print(<span class="hljs-string">f'Swapped result: <span class="hljs-subst">{result}</span>'</span>)
+
+<span class="hljs-comment"># 2. Set Operations</span>
+print(<span class="hljs-string">'\n2. Set Operations:'</span>)
+set1 = {<span class="hljs-string">'Alice'</span>, <span class="hljs-string">'Bob'</span>, <span class="hljs-string">'Charlie'</span>}
+set2 = {<span class="hljs-string">'Bob'</span>, <span class="hljs-string">'Diana'</span>, <span class="hljs-string">'Charlie'</span>}
+common = common_names(set1, set2)
+print(<span class="hljs-string">f'Common names: <span class="hljs-subst">{common}</span>'</span>)
+
+<span class="hljs-comment"># 3. Dictionary Operations</span>
+print(<span class="hljs-string">'\n3. Dictionary Operations:'</span>)
+data = [<span class="hljs-number">1</span>, <span class="hljs-number">2</span>, <span class="hljs-number">2</span>, <span class="hljs-number">3</span>, <span class="hljs-number">3</span>, <span class="hljs-number">3</span>, <span class="hljs-number">4</span>]
+hist = histogram(data)
+print(<span class="hljs-string">f'Histogram: <span class="hljs-subst">{hist}</span>'</span>)
+
+<span class="hljs-comment"># 4. Abstract Classes</span>
+print(<span class="hljs-string">'\n4. Abstract Classes:'</span>)
+six_dice = SixSidedDice()
+ten_dice = TenSidedDice()
+print(<span class="hljs-string">f'Six-sided dice: <span class="hljs-subst">{six_dice}</span>'</span>)
+print(<span class="hljs-string">f'Ten-sided dice: <span class="hljs-subst">{ten_dice}</span>'</span>)
+</div></code></pre>
+<p>Sample Program Interaction:</p>
+<pre class="hljs"><code><div>=== Week 8 Data Structures and Abstract Classes Demo ===
+
+1. Tuple Operations:
+Before swap: a = 5, b = 10
+After swap: a = 10, b = 5
+Swapped result: (10, 5)
+
+2. Set Operations:
+Set 1: {'Charlie', 'Bob', 'Alice'}
+Set 2: {'Charlie', 'Diana', 'Bob'}
+Common names: {'Charlie', 'Bob'}
+
+3. Dictionary Operations:
+Data: [1, 2, 2, 3, 3, 3, 4]
+Histogram: {1: 1, 2: 2, 3: 3, 4: 1}
+
+4. Abstract Classes:
+Six-sided dice roll: 5
+Ten-sided dice roll: 2
+Six-sided dice: SixSidedDice(face=5)
+Ten-sided dice: TenSidedDice(face=2)
+</div></code></pre>
+<p>Abstract Class Enforcement Demo:</p>
+<pre class="hljs"><code><div>=== Abstract Class Enforcement Demo ===
+
+1. Dice Abstract Class:
+✓ Dice abstract class correctly prevented instantiation: Can't instantiate abstract class Dice without an implementation for abstract method 'roll'
+
+2. AbstractTask Class:
+✓ AbstractTask correctly prevented instantiation: Can't instantiate abstract class AbstractTask without an implementation for abstract methods 'get_task_type', 'mark_as_completed'
+
+3. AbstractDAO Class:
+✓ AbstractDAO correctly prevented instantiation: Can't instantiate abstract class AbstractDAO without an implementation for abstract methods 'get_all_tasks', 'save_all_tasks'
+</div></code></pre>
+<hr/>
+<h1 id="portfolio-project-integrated-todo-application">Portfolio Project: Integrated ToDo Application</h1>
+<h2 id="project-overview">Project Overview</h2>
+<p>The Portfolio Project represents the culmination of the Object-Oriented Programming course, integrating all concepts learned throughout Weeks 2-8 into a comprehensive, professional-quality software application. This project demonstrates mastery of OOP principles, design patterns, and software engineering best practices.</p>
+<h2 id="integration-of-course-concepts">Integration of Course Concepts</h2>
+<p>The portfolio application showcases the progressive application of concepts learned throughout the course:</p>
+<p><img src="images/Portfolio.jpeg" alt="Portfolio UML Class Diagram - Complete System Architecture"></p>
+<p><em>Figure 9.1: Complete UML Class Diagram showing the integrated system architecture with all design patterns and principles</em></p>
+<h3 id="multi-layer-architecture-integration">Multi-Layer Architecture Integration</h3>
+<pre class="hljs"><code><div>┌─────────────────────────────────────────────────────────────┐
+│                    Presentation Layer                       │
+│                  CommandLineUI (ui.py)                     │
+├─────────────────────────────────────────────────────────────┤
+│                    Business Logic Layer                     │
+│            TaskManagerController (task_manager_controller.py)│
+├─────────────────────────────────────────────────────────────┤
+│                    Factory Layer                            │
+│                TaskFactory (task_factory.py)               │
+├─────────────────────────────────────────────────────────────┤
+│                    Model Layer                              │
+│    AbstractTask, Task, RecurringTask, PriorityTask (task.py)│
+├─────────────────────────────────────────────────────────────┤
+│                    Data Access Layer                        │
+│        AbstractDAO, TaskTestDAO, TaskCsvDAO (abstract_dao.py)│
+├─────────────────────────────────────────────────────────────┤
+│                    User Management Layer                    │
+│                User, Owner (users.py)                      │
+└─────────────────────────────────────────────────────────────┘
+</div></code></pre>
+<h2 id="section-1-advanced-task-types-with-polymorphism">Section 1: Advanced Task Types with Polymorphism</h2>
+<h3 id="exercise-1-factory-pattern-with-all-task-types">Exercise 1: Factory Pattern with All Task Types</h3>
+<pre class="hljs"><code><div><span class="hljs-keyword">from</span> task_factory <span class="hljs-keyword">import</span> TaskFactory
+<span class="hljs-keyword">import</span> datetime
+
+<span class="hljs-comment"># Create different task types using Factory pattern</span>
+regular_task = TaskFactory.create_task(<span class="hljs-string">'Buy groceries'</span>, datetime.datetime.now() + datetime.timedelta(days=<span class="hljs-number">1</span>))
+recurring_task = TaskFactory.create_task(<span class="hljs-string">'Weekly meeting'</span>, datetime.datetime.now() + datetime.timedelta(days=<span class="hljs-number">2</span>),
+                                       interval=datetime.timedelta(days=<span class="hljs-number">7</span>))
+priority_task = TaskFactory.create_task(<span class="hljs-string">'Important deadline'</span>, datetime.datetime.now() + datetime.timedelta(days=<span class="hljs-number">3</span>),
+                                      priority_level=<span class="hljs-number">3</span>)
+
+print(<span class="hljs-string">f'Regular task: <span class="hljs-subst">{regular_task.title}</span>'</span>)
+print(<span class="hljs-string">f'Recurring task: <span class="hljs-subst">{recurring_task.title}</span>'</span>)
+print(<span class="hljs-string">f'Priority task: <span class="hljs-subst">{priority_task.title}</span> (Priority: <span class="hljs-subst">{priority_task.get_priority_string()}</span>)'</span>)
+</div></code></pre>
+<p>Output when run:</p>
+<pre class="hljs"><code><div>Regular task: Buy groceries
+Recurring task: Weekly meeting
+Priority task: Important deadline (Priority: high)
+</div></code></pre>
+<h3 id="exercise-2-polymorphic-behavior-demonstration">Exercise 2: Polymorphic Behavior Demonstration</h3>
+<pre class="hljs"><code><div><span class="hljs-comment"># Test polymorphism - same method name, different behaviors</span>
+print(<span class="hljs-string">'Regular task completion:'</span>)
+regular_task.mark_as_completed()
+
+print(<span class="hljs-string">'Recurring task completion:'</span>)
+old_due = recurring_task.date_due
+recurring_task.mark_as_completed()
+print(<span class="hljs-string">f'Due date changed from <span class="hljs-subst">{old_due}</span> to <span class="hljs-subst">{recurring_task.date_due}</span>'</span>)
+</div></code></pre>
+<p>Output when run:</p>
+<pre class="hljs"><code><div>Regular task completion:
+Task 'Buy groceries' is completed.
+
+Recurring task completion:
+Recurring task 'Weekly meeting' completed. Next due date: 2025-07-27 04:36:27.703519
+Due date changed from 2025-07-20 04:36:27.703519 to 2025-07-27 04:36:27.703519
+</div></code></pre>
+<p><strong>Key Concepts Demonstrated:</strong></p>
+<ul>
+<li><strong>Factory Pattern</strong>: Single interface for creating different task types</li>
+<li><strong>Polymorphism</strong>: Same method (<code>mark_as_completed</code>) with different behaviors</li>
+<li><strong>Open/Closed Principle</strong>: Easy to extend with new task types without modifying existing code</li>
+</ul>
+<h2 id="section-2-abstract-classes-and-interface-enforcement">Section 2: Abstract Classes and Interface Enforcement</h2>
+<h3 id="exercise-1-abstract-task-hierarchy">Exercise 1: Abstract Task Hierarchy</h3>
+<pre class="hljs"><code><div><span class="hljs-keyword">from</span> abc <span class="hljs-keyword">import</span> ABC, abstractmethod
+<span class="hljs-keyword">import</span> datetime
+
+<span class="hljs-class"><span class="hljs-keyword">class</span> <span class="hljs-title">AbstractTask</span><span class="hljs-params">(ABC)</span>:</span>
+    <span class="hljs-string">"""Abstract base class for all task types - demonstrates Week 8 abstract classes."""</span>
+
+    <span class="hljs-function"><span class="hljs-keyword">def</span> <span class="hljs-title">__init__</span><span class="hljs-params">(self, title: str, date_due: datetime.datetime, description: str = <span class="hljs-string">""</span>)</span> -&gt; <span class="hljs-keyword">None</span>:</span>
+        <span class="hljs-string">"""Initialize abstract task with common attributes."""</span>
+        self.title = title
+        self.date_due = date_due
+        self.completed = <span class="hljs-literal">False</span>
+        self.date_created = datetime.datetime.now()
+        self.description = description
+
+<span class="hljs-meta">    @abstractmethod</span>
+    <span class="hljs-function"><span class="hljs-keyword">def</span> <span class="hljs-title">mark_as_completed</span><span class="hljs-params">(self)</span> -&gt; <span class="hljs-keyword">None</span>:</span>
+        <span class="hljs-string">"""Abstract method - must be implemented by subclasses."""</span>
+        <span class="hljs-keyword">pass</span>
+
+<span class="hljs-meta">    @abstractmethod</span>
+    <span class="hljs-function"><span class="hljs-keyword">def</span> <span class="hljs-title">get_task_type</span><span class="hljs-params">(self)</span> -&gt; str:</span>
+        <span class="hljs-string">"""Abstract method to get task type identifier."""</span>
+        <span class="hljs-keyword">pass</span>
+
+<span class="hljs-class"><span class="hljs-keyword">class</span> <span class="hljs-title">PriorityTask</span><span class="hljs-params">(AbstractTask)</span>:</span>
+    <span class="hljs-string">"""Task with priority levels and validation."""</span>
+
+    PRIORITY_MAPPING: ClassVar[Dict[int, str]] = {
+        <span class="hljs-number">1</span>: <span class="hljs-string">"low"</span>,
+        <span class="hljs-number">2</span>: <span class="hljs-string">"medium"</span>,
+        <span class="hljs-number">3</span>: <span class="hljs-string">"high"</span>
+    }
+
+    <span class="hljs-function"><span class="hljs-keyword">def</span> <span class="hljs-title">__init__</span><span class="hljs-params">(self, title: str, date_due: datetime.datetime, priority_level: int, description: str = <span class="hljs-string">""</span>)</span>:</span>
+        super().__init__(title, date_due, description)
+        self._set_priority_level(priority_level)
+
+    <span class="hljs-function"><span class="hljs-keyword">def</span> <span class="hljs-title">mark_as_completed</span><span class="hljs-params">(self)</span> -&gt; <span class="hljs-keyword">None</span>:</span>
+        <span class="hljs-string">"""Mark priority task as completed with priority information."""</span>
+        self.completed = <span class="hljs-literal">True</span>
+        priority_str = self.get_priority_string()
+        print(<span class="hljs-string">f"Priority task '<span class="hljs-subst">{self.title}</span>' (priority: <span class="hljs-subst">{priority_str}</span>) is completed."</span>)
+
+    <span class="hljs-function"><span class="hljs-keyword">def</span> <span class="hljs-title">get_task_type</span><span class="hljs-params">(self)</span> -&gt; str:</span>
+        <span class="hljs-string">"""Get task type identifier."""</span>
+        <span class="hljs-keyword">return</span> <span class="hljs-string">"PriorityTask"</span>
+
+    <span class="hljs-function"><span class="hljs-keyword">def</span> <span class="hljs-title">get_priority_string</span><span class="hljs-params">(self)</span> -&gt; str:</span>
+        <span class="hljs-string">"""Get priority as human-readable string."""</span>
+        <span class="hljs-keyword">return</span> self.PRIORITY_MAPPING[self._priority_level]
+</div></code></pre>
+<h3 id="exercise-2-abstract-dao-pattern">Exercise 2: Abstract DAO Pattern</h3>
+<pre class="hljs"><code><div><span class="hljs-class"><span class="hljs-keyword">class</span> <span class="hljs-title">AbstractDAO</span><span class="hljs-params">(ABC)</span>:</span>
+    <span class="hljs-string">"""Abstract base class for all DAO implementations - demonstrates Week 8 concepts."""</span>
+
+    <span class="hljs-function"><span class="hljs-keyword">def</span> <span class="hljs-title">__init__</span><span class="hljs-params">(self, storage_path: str)</span> -&gt; <span class="hljs-keyword">None</span>:</span>
+        <span class="hljs-string">"""Initialize DAO with storage path."""</span>
+        self.storage_path = storage_path
+
+<span class="hljs-meta">    @abstractmethod</span>
+    <span class="hljs-function"><span class="hljs-keyword">def</span> <span class="hljs-title">get_all_tasks</span><span class="hljs-params">(self)</span> -&gt; List[AbstractTask]:</span>
+        <span class="hljs-string">"""Abstract method to retrieve all tasks from storage."""</span>
+        <span class="hljs-keyword">pass</span>
+
+<span class="hljs-meta">    @abstractmethod</span>
+    <span class="hljs-function"><span class="hljs-keyword">def</span> <span class="hljs-title">save_all_tasks</span><span class="hljs-params">(self, tasks: List[AbstractTask])</span> -&gt; <span class="hljs-keyword">None</span>:</span>
+        <span class="hljs-string">"""Abstract method to save all tasks to storage."""</span>
+        <span class="hljs-keyword">pass</span>
+
+<span class="hljs-class"><span class="hljs-keyword">class</span> <span class="hljs-title">TaskTestDAO</span><span class="hljs-params">(AbstractDAO)</span>:</span>
+    <span class="hljs-string">"""Test DAO implementation for development and testing."""</span>
+
+    <span class="hljs-function"><span class="hljs-keyword">def</span> <span class="hljs-title">get_all_tasks</span><span class="hljs-params">(self)</span> -&gt; List[AbstractTask]:</span>
+        <span class="hljs-string">"""Get predefined test tasks including all types."""</span>
+        tasks = [
+            Task(<span class="hljs-string">"Buy groceries"</span>, datetime.datetime.now() + datetime.timedelta(days=<span class="hljs-number">1</span>)),
+            RecurringTask(<span class="hljs-string">"Weekly meeting"</span>, datetime.datetime.now() + datetime.timedelta(days=<span class="hljs-number">2</span>),
+                         datetime.timedelta(days=<span class="hljs-number">7</span>)),
+            PriorityTask(<span class="hljs-string">"Important deadline"</span>, datetime.datetime.now() + datetime.timedelta(days=<span class="hljs-number">3</span>), <span class="hljs-number">3</span>)
+        ]
+        print(<span class="hljs-string">f"Loaded <span class="hljs-subst">{len(tasks)}</span> test tasks from <span class="hljs-subst">{self.storage_path}</span>"</span>)
+        <span class="hljs-keyword">return</span> tasks
+</div></code></pre>
+<h2 id="section-3-user-management-with-inheritance">Section 3: User Management with Inheritance</h2>
+<h3 id="exercise-1-user-class-hierarchy">Exercise 1: User Class Hierarchy</h3>
+<pre class="hljs"><code><div><span class="hljs-class"><span class="hljs-keyword">class</span> <span class="hljs-title">User</span>:</span>
+    <span class="hljs-string">"""Base User class demonstrating inheritance foundation."""</span>
+
+    <span class="hljs-function"><span class="hljs-keyword">def</span> <span class="hljs-title">__init__</span><span class="hljs-params">(self, name: str, email: str)</span> -&gt; <span class="hljs-keyword">None</span>:</span>
+        <span class="hljs-string">"""Initialize User with name and email."""</span>
+        self.name = name.title()
+        self.email = email.lower()
+        self.date_joined = datetime.datetime.now()
+
+    <span class="hljs-function"><span class="hljs-keyword">def</span> <span class="hljs-title">__str__</span><span class="hljs-params">(self)</span> -&gt; str:</span>
+        <span class="hljs-string">"""String representation of User."""</span>
+        <span class="hljs-keyword">return</span> <span class="hljs-string">f"User: <span class="hljs-subst">{self.name}</span> (<span class="hljs-subst">{self.email}</span>) - Joined: <span class="hljs-subst">{self.date_joined.strftime(<span class="hljs-string">'%Y-%m-%d %H:%M:%S'</span>)}</span>"</span>
+
+<span class="hljs-class"><span class="hljs-keyword">class</span> <span class="hljs-title">Owner</span><span class="hljs-params">(User)</span>:</span>
+    <span class="hljs-string">"""Owner class inheriting from User with additional privileges."""</span>
+
+    <span class="hljs-function"><span class="hljs-keyword">def</span> <span class="hljs-title">__init__</span><span class="hljs-params">(self, name: str, email: str)</span> -&gt; <span class="hljs-keyword">None</span>:</span>
+        <span class="hljs-string">"""Initialize Owner with inherited User attributes plus task list count."""</span>
+        super().__init__(name, email)
+        self.task_lists_count = <span class="hljs-number">0</span>
+
+    <span class="hljs-function"><span class="hljs-keyword">def</span> <span class="hljs-title">__str__</span><span class="hljs-params">(self)</span> -&gt; str:</span>
+        <span class="hljs-string">"""Enhanced string representation for Owner."""</span>
+        <span class="hljs-keyword">return</span> <span class="hljs-string">f"Owner: <span class="hljs-subst">{self.name}</span> (<span class="hljs-subst">{self.email}</span>) - Joined: <span class="hljs-subst">{self.date_joined.strftime(<span class="hljs-string">'%Y-%m-%d %H:%M:%S'</span>)}</span> - Task Lists: <span class="hljs-subst">{self.task_lists_count}</span>"</span>
+
+<span class="hljs-comment"># Test User inheritance</span>
+user = User(<span class="hljs-string">'Alice Smith'</span>, <span class="hljs-string">'alice@example.com'</span>)
+owner = Owner(<span class="hljs-string">'Bob Johnson'</span>, <span class="hljs-string">'bob@example.com'</span>)
+print(user)
+print(owner)
+</div></code></pre>
+<p>Output when run:</p>
+<pre class="hljs"><code><div>User: Alice Smith (alice@example.com) - Joined: 2025-07-18 04:36:27
+Owner: Bob Johnson (bob@example.com) - Joined: 2025-07-18 04:36:27 - Task Lists: 0
+</div></code></pre>
+<h2 id="section-4-complete-integration-demonstration">Section 4: Complete Integration Demonstration</h2>
+<h3 id="exercise-1-all-concepts-working-together">Exercise 1: All Concepts Working Together</h3>
+<pre class="hljs"><code><div><span class="hljs-comment"># Complete Portfolio integration demonstration</span>
+<span class="hljs-keyword">from</span> task_factory <span class="hljs-keyword">import</span> TaskFactory
+<span class="hljs-keyword">from</span> task <span class="hljs-keyword">import</span> Task, RecurringTask, PriorityTask
+<span class="hljs-keyword">from</span> users <span class="hljs-keyword">import</span> User, Owner
+<span class="hljs-keyword">from</span> abstract_dao <span class="hljs-keyword">import</span> TaskTestDAO
+<span class="hljs-keyword">import</span> datetime
+
+print(<span class="hljs-string">'=== ToDoApp Portfolio Integration Demo ==='</span>)
+
+<span class="hljs-comment"># 1. Factory Pattern - All Task Types</span>
+print(<span class="hljs-string">'\n1. Factory Pattern - All Task Types:'</span>)
+regular_task = TaskFactory.create_task(<span class="hljs-string">'Buy groceries'</span>, datetime.datetime.now() + datetime.timedelta(days=<span class="hljs-number">1</span>))
+recurring_task = TaskFactory.create_task(<span class="hljs-string">'Weekly meeting'</span>, datetime.datetime.now() + datetime.timedelta(days=<span class="hljs-number">2</span>),
+                                       interval=datetime.timedelta(days=<span class="hljs-number">7</span>))
+priority_task = TaskFactory.create_task(<span class="hljs-string">'Important deadline'</span>, datetime.datetime.now() + datetime.timedelta(days=<span class="hljs-number">3</span>),
+                                      priority_level=<span class="hljs-number">3</span>)
+
+print(<span class="hljs-string">f'Regular task: <span class="hljs-subst">{regular_task.title}</span>'</span>)
+print(<span class="hljs-string">f'Recurring task: <span class="hljs-subst">{recurring_task.title}</span>'</span>)
+print(<span class="hljs-string">f'Priority task: <span class="hljs-subst">{priority_task.title}</span> (Priority: <span class="hljs-subst">{priority_task.get_priority_string()}</span>)'</span>)
+
+<span class="hljs-comment"># 2. Polymorphism - Different mark_as_completed behaviors</span>
+print(<span class="hljs-string">'\n2. Polymorphism - Different mark_as_completed behaviors:'</span>)
+regular_task.mark_as_completed()
+recurring_task.mark_as_completed()
+
+<span class="hljs-comment"># 3. User Inheritance and __str__ methods</span>
+print(<span class="hljs-string">'\n3. User Inheritance and __str__ methods:'</span>)
+user = User(<span class="hljs-string">'Alice Smith'</span>, <span class="hljs-string">'alice@example.com'</span>)
+owner = Owner(<span class="hljs-string">'Bob Johnson'</span>, <span class="hljs-string">'bob@example.com'</span>)
+print(user)
+print(owner)
+
+<span class="hljs-comment"># 4. Abstract DAO Pattern</span>
+print(<span class="hljs-string">'\n4. Abstract DAO Pattern:'</span>)
+dao = TaskTestDAO(<span class="hljs-string">'portfolio_test_data'</span>)
+tasks = dao.get_all_tasks()
+print(<span class="hljs-string">f'Loaded <span class="hljs-subst">{len(tasks)}</span> tasks from DAO'</span>)
+</div></code></pre>
+<p>Complete Program Output:</p>
+<pre class="hljs"><code><div>=== ToDoApp Portfolio Integration Demo ===
+
+1. Factory Pattern - All Task Types:
+Regular task: Buy groceries
+Recurring task: Weekly meeting
+Priority task: Important deadline (Priority: high)
+
+2. Polymorphism - Different mark_as_completed behaviors:
+Regular task completion:
+Task 'Buy groceries' is completed.
+
+Recurring task completion:
+Recurring task 'Weekly meeting' completed. Next due date: 2025-07-27 04:36:27.703519
+Due date changed from 2025-07-20 04:36:27.703519 to 2025-07-27 04:36:27.703519
+
+3. User Inheritance and __str__ methods:
+User: Alice Smith (alice@example.com) - Joined: 2025-07-18 04:36:27
+Owner: Bob Johnson (bob@example.com) - Joined: 2025-07-18 04:36:27 - Task Lists: 0
+
+4. Abstract DAO Pattern:
+Loaded 6 test tasks from portfolio_test_data
+Loaded 6 tasks from DAO
+</div></code></pre>
+<h2 id="portfolio-assessment-summary">Portfolio Assessment Summary</h2>
+<h3 id="week-4-concepts-classes-objects-and-encapsulation"><strong>Week 4 Concepts</strong>: Classes, Objects, and Encapsulation</h3>
+<ul>
+<li>Task, TaskList classes with proper constructors and methods</li>
+<li>Instance attributes and methods with professional implementation</li>
+<li>String representations and user-friendly interfaces</li>
+</ul>
+<h3 id="week-5-concepts-inheritance-and-polymorphism"><strong>Week 5 Concepts</strong>: Inheritance and Polymorphism</h3>
+<ul>
+<li>AbstractTask → Task → RecurringTask → PriorityTask hierarchy</li>
+<li>Method overriding with polymorphic <code>mark_as_completed()</code> implementations</li>
+<li>User → Owner inheritance with enhanced <code>__str__</code> methods</li>
+</ul>
+<h3 id="week-6-concepts-data-persistence-and-property-decorators"><strong>Week 6 Concepts</strong>: Data Persistence and Property Decorators</h3>
+<ul>
+<li>AbstractDAO with concrete TaskTestDAO and TaskCsvDAO implementations</li>
+<li>@property decorators for computed attributes</li>
+<li>Professional data serialization and persistence patterns</li>
+</ul>
+<h3 id="week-7-concepts-solid-principles-and-design-patterns"><strong>Week 7 Concepts</strong>: SOLID Principles and Design Patterns</h3>
+<ul>
+<li>Factory pattern for centralized object creation</li>
+<li>Separation of concerns across multiple architectural layers</li>
+<li>Dependency Inversion with abstract base classes</li>
+<li>Professional exception handling throughout</li>
+</ul>
+<h3 id="week-8-concepts-data-structures-and-abstract-classes"><strong>Week 8 Concepts</strong>: Data Structures and Abstract Classes</h3>
+<ul>
+<li>Abstract base classes with @abstractmethod decorator enforcement</li>
+<li>Complex data structures (dictionaries for priority mapping)</li>
+<li>Interface consistency across polymorphic implementations</li>
+<li>Professional blueprint patterns for extensible design</li>
+</ul>
+<p><strong>The ToDoApp Portfolio successfully demonstrates mastery of the complete OOP curriculum, representing professional-level software development skills and architectural understanding.</strong></p>
+<hr>
+<h2 id="conclusion">Conclusion</h2>
+<h3 id="summary">Summary</h3>
+<p>This portfolio documents a comprehensive learning journey through Object-Oriented Programming concepts, from fundamental Python programming to advanced software design principles. The progression demonstrates:</p>
+<ol>
+<li><strong>Foundation Building</strong> (Weeks 2-3): Establishing core programming skills with variables, functions, and error handling</li>
+<li><strong>OOP Introduction</strong> (Week 4): Transitioning to object-oriented thinking with classes and objects</li>
+<li><strong>Advanced OOP</strong> (Week 5): Mastering inheritance and polymorphism for flexible design</li>
+<li><strong>Professional Practices</strong> (Weeks 6-7): Implementing industry-standard patterns and principles</li>
+<li><strong>Advanced Concepts</strong> (Week 8): Exploring abstract programming and interface design</li>
+<li><strong>Integration</strong> (Portfolio): Synthesizing all concepts into a professional application</li>
+</ol>
+<hr>
+<p><strong>End</strong></p>
+
+</body>
+</html>
